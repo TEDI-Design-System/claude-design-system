@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * TableOfContents from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/navigation/table-of-contents/table-of-contents.stories.tsx).
+ * TableOfContents from @tedi-design-system/react@21.0.1-rc.1 (stories: ./src/tedi/components/navigation/table-of-contents/table-of-contents.stories.tsx).
  */
 export interface TableOfContentsProps {
   /** `TableOfContents.Item` elements. An item's non-`Item` children are its link / label; nested `TableOfContents.Item` children become its sub-items. */

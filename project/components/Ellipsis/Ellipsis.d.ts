@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Ellipsis from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/misc/ellipsis/ellipsis.stories.tsx).
+ * Ellipsis from @tedi-design-system/react@21.0.1-rc.1 (stories: ./src/tedi/components/misc/ellipsis/ellipsis.stories.tsx).
  */
 export interface EllipsisProps {
   /** The content to be displayed inside the ellipsis container. */
@@ -10,7 +10,7 @@ export interface EllipsisProps {
   lineClamp?: number;
   /** Where the ellipsis is placed. - `end` — trailing ellipsis, multi-line (clamped by `lineClamp`). - `start` — leading ellipsis, single-line (keeps the end of the text visible, e.g. for file paths or IDs). */
   position?: EllipsisPosition;
-  /** Determines whether a popover should be displayed when the text is truncated. If `true`, hovering over the truncated text will show the full content in a popover. */
+  /** Determines whether a tooltip should be displayed when the text is truncated. If `true`, hovering over or focusing the truncated text will show the full content in a tooltip. */
   popover?: boolean;
   /** Adds a custom CSS class to the Ellipsis element for additional styling or theming purposes */
   className?: string;

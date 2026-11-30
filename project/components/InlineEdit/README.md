@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Type, Sizes, Value Type, Edit Icon Posit
 import * as React from 'react';
 
 /**
- * InlineEdit from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/inline-edit/inline-edit.stories.tsx).
+ * InlineEdit from @tedi-design-system/react@21.0.1-rc.1 (stories: ./src/tedi/components/form/inline-edit/inline-edit.stories.tsx).
  */
 export interface InlineEditProps<T> {
   /** Accessible label for the field (announced on the read trigger). */

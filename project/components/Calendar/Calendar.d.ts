@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Calendar from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/calendar/calendar.stories.tsx).
+ * Calendar from @tedi-design-system/react@21.0.1-rc.1 (stories: ./src/tedi/components/content/calendar/calendar.stories.tsx).
  */
 export interface CalendarProps {
   /** Current view of the calendar. Can be `'days'`, `'months'`, or `'years'`. Controls which calendar grid is displayed. */

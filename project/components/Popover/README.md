@@ -10,7 +10,7 @@ Variants (see `preview.html`): Default, Content Examples, Heading, Trigger, Arro
 import * as React from 'react';
 
 /**
- * Popover from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/overlays/popover/popover.stories.tsx).
+ * Popover from @tedi-design-system/react@21.0.1-rc.1 (stories: ./src/tedi/components/overlays/popover/popover.stories.tsx).
  */
 export interface PopoverProps {
   /** Adds correct event listeners that change the open state. */

@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Size, States, Field Options, Value Type,
 import * as React from 'react';
 
 /**
- * DateField from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/date-field/date-field.stories.tsx).
+ * DateField from @tedi-design-system/react@21.0.1-rc.1 (stories: ./src/tedi/components/form/date-field/date-field.stories.tsx).
  */
 export interface DateFieldProps {
   /** Unique identifier for the date field. */
