@@ -8,12 +8,12 @@ Variants (see `preview.html`): Default, Sizes, Sizes With Background, Colors, Ba
 import * as React from 'react';
 
 /**
- * Icon from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/base/icon/icon.stories.tsx).
+ * Icon from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/base/icon/icon.stories.tsx).
  */
 export interface IconProps {
   /** Name of material icon https://fonts.google.com/icons */
   name: string;
-  /** Additional classes to style the icon or its wrapper. - If `background` is provided, the `className` will be applied to the wrapper element. - If `background` is not provided, the `className` will be applied directly to the icon element. */
+  /** Additional classes to style the icon or its wrapper. - If `backgroundColor` is provided, the `className` will be applied to the wrapper element. - If `backgroundColor` is not provided, the `className` will be applied directly to the icon element. */
   className?: string;
   /** Type of icon It is recommended to only use one type throughout your app, and to load only that type's font (`icons/<type>.css` with `index-without-icons.css`) instead of all three via `index.css`. */
   type?: IconType;
@@ -26,8 +26,10 @@ export interface IconProps {
   /** Icons label for screen-readers. If omitted then the icon is hidden for screen-readers. */
   label?: string;
   /** Add round background */
+  backgroundColor?: IconBackgroundColor;
+  /** **Deprecated.** Use `backgroundColor` instead. */
   background?: IconBackgroundColor;
-  /** Type of display */
+  /** Display mode of the icon. `inline` sizes it to the surrounding text. */
   display?: 'block';
 }
 
@@ -80,14 +82,14 @@ export const SizesWithBackground: Story = {
         name: 'info',
         property: 'size',
         color: 'brand',
-        background: 'brand-secondary',
+        backgroundColor: 'brand-secondary',
         size: 16,
       },
       {
         name: 'vaccines',
         property: 'size',
         color: 'brand',
-        background: 'brand-secondary',
+        backgroundColor: 'brand-secondary',
         size: 24,
       },
     ],

@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Dropdown from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/overlays/dropdown/dropdown.stories.tsx).
+ * Dropdown from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/overlays/dropdown/dropdown.stories.tsx).
  */
 export interface DropdownProps {
   /** Child elements — must include exactly one `Dropdown.Trigger` and one `Dropdown.Content` */

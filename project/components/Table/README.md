@@ -104,7 +104,7 @@ Variants (see `preview.html`): Default, Sizes, Simple, Merged Cells, Grouped Row
 import * as React from 'react';
 
 /**
- * Table from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/table/table.stories.tsx).
+ * Table from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/content/table/table.stories.tsx).
  */
 export interface TableProps<TData> {
   /** Unique identifier for the table. Used for accessibility and as the default persistence key namespace. */
@@ -229,7 +229,7 @@ interface TablePaginationOptions {
     pageSizeOptions?: number[] | false;
     /**
      * Props forwarded to the built-in `Pagination` to customise its appearance
-     * and behaviour — e.g. `background`, `borders`, `hideResults`,
+     * and behaviour — e.g. `backgroundColor`, `borders`, `hideResults`,
      * `showPrevNextButtons`, `arrowVariant`, `labels`. The data / state props the
      * Table owns (`pageCount`, `page`, `totalItems`, `pageSize`, `pageSizeOptions`
      * and the change handlers) are managed internally and cannot be overridden.

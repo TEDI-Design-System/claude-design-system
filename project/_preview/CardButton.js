@@ -287,6 +287,20 @@ var __dsPreview = (() => {
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, use_scroll_fade_exports);
 
+  // tedi:src/tedi/helpers/hooks/use-scroll-spy.ts
+  var use_scroll_spy_exports = {};
+  __export(use_scroll_spy_exports, {
+    default: () => use_scroll_spy_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(use_scroll_spy_exports, __toESM(require_tedi_namespace()));
+  var ns11 = window.Tedi;
+  var use_scroll_spy_default = ns11["useScrollSpy"] ?? ns11;
+
+  // src/tedi/helpers/index.ts
+  __reExport(helpers_exports, use_scroll_spy_exports);
+
   // tedi:src/tedi/helpers/polymorphic/types.ts
   var types_exports = {};
   __export(types_exports, {
@@ -295,8 +309,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(types_exports, __toESM(require_tedi_namespace()));
-  var ns11 = window.Tedi;
-  var types_default = ns11["types.ts"] ?? ns11;
+  var ns12 = window.Tedi;
+  var types_default = ns12["types.ts"] ?? ns12;
 
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, types_exports);
@@ -309,8 +323,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(icon_exports, __toESM(require_tedi_namespace()));
-  var ns12 = window.Tedi;
-  var icon_default = ns12["Icon"] ?? ns12;
+  var ns13 = window.Tedi;
+  var icon_default = ns13["Icon"] ?? ns13;
 
   // tedi:src/tedi/components/base/typography/text/text.tsx
   var text_exports = {};
@@ -320,8 +334,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(text_exports, __toESM(require_tedi_namespace()));
-  var ns13 = window.Tedi;
-  var text_default = ns13["Text"] ?? ns13;
+  var ns14 = window.Tedi;
+  var text_default = ns14["Text"] ?? ns14;
 
   // tedi:src/tedi/components/content/card/card.tsx
   var card_exports = {};
@@ -331,8 +345,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(card_exports, __toESM(require_tedi_namespace()));
-  var ns14 = window.Tedi;
-  var card_default = ns14["Card"] ?? ns14;
+  var ns15 = window.Tedi;
+  var card_default = ns15["Card"] ?? ns15;
 
   // tedi:src/tedi/components/content/text-group/text-group.tsx
   var text_group_exports = {};
@@ -342,8 +356,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(text_group_exports, __toESM(require_tedi_namespace()));
-  var ns15 = window.Tedi;
-  var text_group_default = ns15["TextGroup"] ?? ns15;
+  var ns16 = window.Tedi;
+  var text_group_default = ns16["TextGroup"] ?? ns16;
 
   // src/tedi/components/layout/grid/index.ts
   var grid_exports = {};
@@ -358,8 +372,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(row_exports, __toESM(require_tedi_namespace()));
-  var ns16 = window.Tedi;
-  var row_default = ns16["Row"] ?? ns16;
+  var ns17 = window.Tedi;
+  var row_default = ns17["Row"] ?? ns17;
 
   // src/tedi/components/layout/grid/index.ts
   __reExport(grid_exports, row_exports);
@@ -372,8 +386,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(col_exports, __toESM(require_tedi_namespace()));
-  var ns17 = window.Tedi;
-  var col_default = ns17["Col"] ?? ns17;
+  var ns18 = window.Tedi;
+  var col_default = ns18["Col"] ?? ns18;
 
   // src/tedi/components/layout/grid/index.ts
   __reExport(grid_exports, col_exports);
@@ -386,8 +400,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(vertical_spacing_exports, __toESM(require_tedi_namespace()));
-  var ns18 = window.Tedi;
-  var vertical_spacing_default = ns18["VerticalSpacing"] ?? ns18;
+  var ns19 = window.Tedi;
+  var vertical_spacing_default = ns19["VerticalSpacing"] ?? ns19;
 
   // tedi:src/tedi/components/misc/separator/separator.tsx
   var separator_exports = {};
@@ -397,8 +411,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(separator_exports, __toESM(require_tedi_namespace()));
-  var ns19 = window.Tedi;
-  var separator_default = ns19["Separator"] ?? ns19;
+  var ns20 = window.Tedi;
+  var separator_default = ns20["Separator"] ?? ns20;
 
   // tedi:src/tedi/components/misc/stretch-content/stretch-content.tsx
   var stretch_content_exports = {};
@@ -408,8 +422,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(stretch_content_exports, __toESM(require_tedi_namespace()));
-  var ns20 = window.Tedi;
-  var stretch_content_default = ns20["StretchContent"] ?? ns20;
+  var ns21 = window.Tedi;
+  var stretch_content_default = ns21["StretchContent"] ?? ns21;
 
   // tedi:src/tedi/components/tags/status-badge/status-badge.tsx
   var status_badge_exports = {};
@@ -419,8 +433,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(status_badge_exports, __toESM(require_tedi_namespace()));
-  var ns21 = window.Tedi;
-  var status_badge_default = ns21["StatusBadge"] ?? ns21;
+  var ns22 = window.Tedi;
+  var status_badge_default = ns22["StatusBadge"] ?? ns22;
 
   // tedi:src/tedi/components/buttons/card-button/card-button.tsx
   var card_button_exports = {};
@@ -430,8 +444,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(card_button_exports, __toESM(require_tedi_namespace()));
-  var ns22 = window.Tedi;
-  var card_button_default = ns22["CardButton"] ?? ns22;
+  var ns23 = window.Tedi;
+  var card_button_default = ns23["CardButton"] ?? ns23;
 
   // src/tedi/components/buttons/card-button/card-button.stories.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);
@@ -456,7 +470,7 @@ var __dsPreview = (() => {
     /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "arrow_right_alt", color: "secondary" })
   ] }) }) });
   var IconCard = ({ icon, title, description }) => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { gutter: 0, style: { flex: "1 0 auto" }, children: [
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", style: { display: "flex" }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { borderRadius: { right: false }, borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { background: "secondary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: icon, color: "secondary" }) }) }) }) }),
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", style: { display: "flex" }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { borderRadius: { right: false }, borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { backgroundColor: "secondary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: icon, color: "secondary" }) }) }) }) }),
     /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", style: { display: "flex" }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(separator_exports.Separator, { axis: "vertical" }) }),
     /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { style: { display: "flex" }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { borderRadius: { left: false }, borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { style: rowStyle, children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { style: { display: "flex", flexDirection: "column" }, children: [
@@ -629,7 +643,7 @@ var __dsPreview = (() => {
   };
   var ComplexCardTemplate = () => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_button_exports.CardButton, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card, { children: [
     /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { gutter: 0, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", style: { display: "flex" }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { borderRadius: { right: false, bottom: false }, borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { background: "secondary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "prescriptions", color: "secondary" }) }) }) }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", style: { display: "flex" }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { borderRadius: { right: false, bottom: false }, borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { backgroundColor: "secondary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "prescriptions", color: "secondary" }) }) }) }) }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", style: { display: "flex" }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(separator_exports.Separator, { axis: "vertical" }) }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { borderRadius: { left: false, bottom: false }, borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { style: { ...rowStyle, flexWrap: "wrap" }, children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { style: { display: "flex", flexDirection: "column" }, children: [

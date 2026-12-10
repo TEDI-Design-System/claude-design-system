@@ -1,8 +1,8 @@
 {
-  "version": "21.0.0-rc.35",
+  "version": "21.1.0-rc.4",
   "core": "6.13.0",
   "components": 90,
   "projectFiles": 399,
-  "commit": "86bdb19e218ff10f3169539187088cee39313803",
-  "built": "2026-11-26T10:46:41Z"
+  "commit": "1370ed0d8235c4fb67d5eb3948cff50c56ad3d89",
+  "built": "2026-12-10T12:11:07Z"
 }

@@ -427,6 +427,20 @@ var __dsPreview = (() => {
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, use_scroll_fade_exports);
 
+  // tedi:src/tedi/helpers/hooks/use-scroll-spy.ts
+  var use_scroll_spy_exports = {};
+  __export(use_scroll_spy_exports, {
+    default: () => use_scroll_spy_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(use_scroll_spy_exports, __toESM(require_tedi_namespace()));
+  var ns13 = window.Tedi;
+  var use_scroll_spy_default = ns13["useScrollSpy"] ?? ns13;
+
+  // src/tedi/helpers/index.ts
+  __reExport(helpers_exports, use_scroll_spy_exports);
+
   // tedi:src/tedi/helpers/polymorphic/types.ts
   var types_exports = {};
   __export(types_exports, {
@@ -435,8 +449,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(types_exports, __toESM(require_tedi_namespace()));
-  var ns13 = window.Tedi;
-  var types_default = ns13["types.ts"] ?? ns13;
+  var ns14 = window.Tedi;
+  var types_default = ns14["types.ts"] ?? ns14;
 
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, types_exports);
@@ -449,8 +463,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(label_provider_exports, __toESM(require_tedi_namespace()));
-  var ns14 = window.Tedi;
-  var label_provider_default = ns14["LabelProvider"] ?? ns14;
+  var ns15 = window.Tedi;
+  var label_provider_default = ns15["LabelProvider"] ?? ns15;
 
   // tedi:src/tedi/providers/theme-provider/theme-provider.tsx
   var theme_provider_exports = {};
@@ -460,8 +474,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(theme_provider_exports, __toESM(require_tedi_namespace()));
-  var ns15 = window.Tedi;
-  var theme_provider_default = ns15["ThemeProvider"] ?? ns15;
+  var ns16 = window.Tedi;
+  var theme_provider_default = ns16["ThemeProvider"] ?? ns16;
 
   // tedi:src/tedi/components/base/icon/icon.tsx
   var icon_exports = {};
@@ -471,8 +485,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(icon_exports, __toESM(require_tedi_namespace()));
-  var ns16 = window.Tedi;
-  var icon_default = ns16["Icon"] ?? ns16;
+  var ns17 = window.Tedi;
+  var icon_default = ns17["Icon"] ?? ns17;
 
   // tedi:src/tedi/components/base/typography/text/text.tsx
   var text_exports = {};
@@ -482,8 +496,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(text_exports, __toESM(require_tedi_namespace()));
-  var ns17 = window.Tedi;
-  var text_default = ns17["Text"] ?? ns17;
+  var ns18 = window.Tedi;
+  var text_default = ns18["Text"] ?? ns18;
 
   // tedi:src/tedi/components/buttons/button/button.tsx
   var button_exports = {};
@@ -493,8 +507,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(button_exports, __toESM(require_tedi_namespace()));
-  var ns18 = window.Tedi;
-  var button_default = ns18["Button"] ?? ns18;
+  var ns19 = window.Tedi;
+  var button_default = ns19["Button"] ?? ns19;
 
   // tedi:src/tedi/components/content/empty-state/empty-state.tsx
   var empty_state_exports = {};
@@ -504,8 +518,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(empty_state_exports, __toESM(require_tedi_namespace()));
-  var ns19 = window.Tedi;
-  var empty_state_default = ns19["EmptyState"] ?? ns19;
+  var ns20 = window.Tedi;
+  var empty_state_default = ns20["EmptyState"] ?? ns20;
 
   // tedi:src/tedi/components/form/search/search.tsx
   var search_exports = {};
@@ -515,8 +529,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(search_exports, __toESM(require_tedi_namespace()));
-  var ns20 = window.Tedi;
-  var search_default = ns20["Search"] ?? ns20;
+  var ns21 = window.Tedi;
+  var search_default = ns21["Search"] ?? ns21;
 
   // tedi:src/tedi/components/navigation/link/link.tsx
   var link_exports = {};
@@ -526,8 +540,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(link_exports, __toESM(require_tedi_namespace()));
-  var ns21 = window.Tedi;
-  var link_default = ns21["Link"] ?? ns21;
+  var ns22 = window.Tedi;
+  var link_default = ns22["Link"] ?? ns22;
 
   // tedi:src/tedi/components/tags/tag/tag.tsx
   var tag_exports = {};
@@ -537,8 +551,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(tag_exports, __toESM(require_tedi_namespace()));
-  var ns22 = window.Tedi;
-  var tag_default = ns22["Tag"] ?? ns22;
+  var ns23 = window.Tedi;
+  var tag_default = ns23["Tag"] ?? ns23;
 
   // tedi:src/tedi/components/layout/hide-at/hide-at.tsx
   var hide_at_exports = {};
@@ -548,8 +562,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(hide_at_exports, __toESM(require_tedi_namespace()));
-  var ns23 = window.Tedi;
-  var hide_at_default = ns23["HideAt"] ?? ns23;
+  var ns24 = window.Tedi;
+  var hide_at_default = ns24["HideAt"] ?? ns24;
 
   // tedi:src/tedi/components/layout/show-at/show-at.tsx
   var show_at_exports = {};
@@ -559,8 +573,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(show_at_exports, __toESM(require_tedi_namespace()));
-  var ns24 = window.Tedi;
-  var show_at_default = ns24["ShowAt"] ?? ns24;
+  var ns25 = window.Tedi;
+  var show_at_default = ns25["ShowAt"] ?? ns25;
 
   // tedi:src/tedi/components/layout/sidenav/index.ts
   var sidenav_exports = {};
@@ -570,8 +584,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(sidenav_exports, __toESM(require_tedi_namespace()));
-  var ns25 = window.Tedi;
-  var sidenav_default = ns25["SideNav"] ?? ns25;
+  var ns26 = window.Tedi;
+  var sidenav_default = ns26["SideNav"] ?? ns26;
 
   // tedi:src/tedi/components/layout/header/header.tsx
   var header_exports = {};
@@ -581,8 +595,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(header_exports, __toESM(require_tedi_namespace()));
-  var ns26 = window.Tedi;
-  var header_default = ns26["Header"] ?? ns26;
+  var ns27 = window.Tedi;
+  var header_default = ns27["Header"] ?? ns27;
 
   // src/tedi/components/layout/header/header.stories.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);

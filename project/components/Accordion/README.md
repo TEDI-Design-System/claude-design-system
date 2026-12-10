@@ -10,7 +10,7 @@ Variants (see `preview.html`): Default, Variants, Action Types, With Icon Card, 
 import * as React from 'react';
 
 /**
- * Accordion from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/accordion/accordion.stories.tsx).
+ * Accordion from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/content/accordion/accordion.stories.tsx).
  */
 export interface AccordionProps {
   /** Accordion content. Should be one or more `AccordionItem` components. */
@@ -159,7 +159,7 @@ export const Variants: StoryObj = {
           <Accordion.Item>
             <Accordion.Item.Header
               title="Pealkiri"
-              beforeTitle={<Icon name="account_circle" color="brand" background="brand-secondary" size={16} />}
+              beforeTitle={<Icon name="account_circle" color="brand" backgroundColor="brand-secondary" size={16} />}
             />
 // …
 ```

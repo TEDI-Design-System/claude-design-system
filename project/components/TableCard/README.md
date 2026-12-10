@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Simple Card, With Actions, Is Accordion,
 import * as React from 'react';
 
 /**
- * TableCard from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/table-card/table-card.stories.tsx).
+ * TableCard from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/content/table-card/table-card.stories.tsx).
  */
 export interface TableCardProps {
   /** Label / value pairs (one per column) rendered as the card body - a single `<dl>`. */
@@ -335,7 +335,7 @@ export const HasChildrenRows: StoryFn = () => {
         actions={editButton}
       >
         {certificates.map((name) => (
-          <Card.Content key={name} padding={1} background="tertiary" hasSeparator>
+          <Card.Content key={name} padding={1} backgroundColor="tertiary" hasSeparator>
             <VerticalSpacing size={0.5}>
               <TextGroup.List
                 type="horizontal"

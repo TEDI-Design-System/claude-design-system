@@ -346,7 +346,7 @@ var __dsPreview = (() => {
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", children: "Color brand" }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(VisualTestStory, { story: { ...ColorBrand, args: { ...ColorBrand.args, idPrefix: "vt-brand-" } } })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { background: "brand-primary", borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { backgroundColor: "brand-primary", borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", color: "white", children: "Color inverted" }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(VisualTestStory, { story: { ...ColorInverted, args: { ...ColorInverted.args, idPrefix: "vt-inverted-" } } })
       ] }) }) })

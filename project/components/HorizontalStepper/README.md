@@ -10,7 +10,7 @@ Variants (see `preview.html`): Default, Second Step, Third Step, With Errors, Wi
 import * as React from 'react';
 
 /**
- * HorizontalStepper from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/navigation/horizontal-stepper/horizontal-stepper.stories.tsx).
+ * HorizontalStepper from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/navigation/horizontal-stepper/horizontal-stepper.stories.tsx).
  */
 export interface HorizontalStepperProps {
   /** `HorizontalStepper.Item` elements, one per step. */
@@ -18,6 +18,8 @@ export interface HorizontalStepperProps {
   /** Accessible name for the navigation landmark. */
   "aria-label"?: string;
   /** Background style of the stepper track. */
+  backgroundColor?: HorizontalStepperBackground;
+  /** **Deprecated.** Use `backgroundColor` instead. */
   background?: HorizontalStepperBackground;
   /** Collapse labels so only the indicators plus the selected step's label are visible. `true` collapses at every width; a breakpoint (`'sm'`, `'md'`, `'lg'`, `'xl'`, `'xxl'`) collapses only below that breakpoint. */
   compact?: HorizontalStepperCompact;
@@ -45,7 +47,7 @@ export const Default: StoryObj = {
   },
   args: {
     'aria-label': 'Form progress',
-    background: 'default',
+    backgroundColor: 'default',
     compact: 'sm',
     item__selected: true,
   },
@@ -158,7 +160,7 @@ export const WithDescriptions: Story = {
 };
 
 /**
- * `background="transparent"` drops the track surface so the stepper blends into
+ * `backgroundColor="transparent"` drops the track surface so the stepper blends into
  * a coloured or patterned page background.
  */
 ```
@@ -168,7 +170,7 @@ export const WithDescriptions: Story = {
 ```tsx
 export const TransparentBackground: Story = {
   render: () => (
-    <HorizontalStepper aria-label="Protsessi sammud" background="transparent" compact="lg">
+    <HorizontalStepper aria-label="Protsessi sammud" backgroundColor="transparent" compact="lg">
       <HorizontalStepper.Item label="Kutse" completed />
       <HorizontalStepper.Item label="Tahteavaldus" selected />
       <HorizontalStepper.Item label="Geenianalüüs" />

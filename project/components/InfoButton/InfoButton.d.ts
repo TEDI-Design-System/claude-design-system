@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * InfoButton from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/buttons/info-button/info-button.stories.tsx).
+ * InfoButton from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/buttons/info-button/info-button.stories.tsx).
  */
 export interface InfoButtonProps {
   /** If true, applies a small size to the InfoButton */
@@ -56,9 +56,13 @@ export interface InfoButtonProps {
 type Breakpoint = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
 type ButtonType = 'primary' | 'secondary' | 'neutral' | 'link';
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';

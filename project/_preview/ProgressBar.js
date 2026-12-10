@@ -303,6 +303,20 @@ var __dsPreview = (() => {
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, use_scroll_fade_exports);
 
+  // tedi:src/tedi/helpers/hooks/use-scroll-spy.ts
+  var use_scroll_spy_exports = {};
+  __export(use_scroll_spy_exports, {
+    default: () => use_scroll_spy_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(use_scroll_spy_exports, __toESM(require_tedi_namespace()));
+  var ns11 = window.Tedi;
+  var use_scroll_spy_default = ns11["useScrollSpy"] ?? ns11;
+
+  // src/tedi/helpers/index.ts
+  __reExport(helpers_exports, use_scroll_spy_exports);
+
   // tedi:src/tedi/helpers/polymorphic/types.ts
   var types_exports = {};
   __export(types_exports, {
@@ -311,8 +325,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(types_exports, __toESM(require_tedi_namespace()));
-  var ns11 = window.Tedi;
-  var types_default = ns11["types.ts"] ?? ns11;
+  var ns12 = window.Tedi;
+  var types_default = ns12["types.ts"] ?? ns12;
 
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, types_exports);
@@ -325,8 +339,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(text_exports, __toESM(require_tedi_namespace()));
-  var ns12 = window.Tedi;
-  var text_default = ns12["Text"] ?? ns12;
+  var ns13 = window.Tedi;
+  var text_default = ns13["Text"] ?? ns13;
 
   // tedi:src/tedi/components/layout/vertical-spacing/index.ts
   var vertical_spacing_exports = {};
@@ -336,8 +350,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(vertical_spacing_exports, __toESM(require_tedi_namespace()));
-  var ns13 = window.Tedi;
-  var vertical_spacing_default = ns13["VerticalSpacing"] ?? ns13;
+  var ns14 = window.Tedi;
+  var vertical_spacing_default = ns14["VerticalSpacing"] ?? ns14;
 
   // tedi:src/tedi/components/loaders/progress-bar/progress-bar.tsx
   var progress_bar_exports = {};
@@ -347,8 +361,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(progress_bar_exports, __toESM(require_tedi_namespace()));
-  var ns14 = window.Tedi;
-  var progress_bar_default = ns14["ProgressBar"] ?? ns14;
+  var ns15 = window.Tedi;
+  var progress_bar_default = ns15["ProgressBar"] ?? ns15;
 
   // src/tedi/components/loaders/progress-bar/progress-bar.stories.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);

@@ -497,6 +497,7 @@ var __dsPreview = (() => {
           ...defaultIconProps,
           ...icon2,
           color: "inherit",
+          backgroundColor: void 0,
           background: void 0,
           className: (0, import_classnames.default)(defaultIconProps.className, icon2?.className)
         };

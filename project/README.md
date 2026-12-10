@@ -1,4 +1,4 @@
-TEDI is the Estonian health-and-social-services design system. This is `@tedi-design-system/react` 21.0.0-rc.35 (core 6.13.0): 90 TEDI-Ready components, the real compiled code, on `window.Tedi`. Build with these components and tokens; each component has its own README under `components/<Name>/`.
+TEDI is the Estonian health-and-social-services design system. This is `@tedi-design-system/react` 21.1.0-rc.4 (core 6.13.0): 90 TEDI-Ready components, the real compiled code, on `window.Tedi`. Build with these components and tokens; each component has its own README under `components/<Name>/`.
 
 ## Start here: wrap everything in the providers
 
@@ -293,7 +293,7 @@ Still exported, but use the replacement in new designs:
 
 | | |
 |---|---|
-| Package | [`@tedi-design-system/react`](https://www.npmjs.com/package/@tedi-design-system/react) 21.0.0-rc.35, the `/tedi` entry (`/community` is not included) |
+| Package | [`@tedi-design-system/react`](https://www.npmjs.com/package/@tedi-design-system/react) 21.1.0-rc.4, the `/tedi` entry (`/community` is not included) |
 | Tokens | `@tedi-design-system/core` 6.13.0: color 165, spacing 27, radius 10, borders 4, containers 13, zIndex 9; component-level tokens are in `components/bundle.css` |
 | Source | https://github.com/TEDI-Design-System/react |
 | Storybook | https://storybook.tedi.ee/react/rc (for people: it is client-rendered, so fetching it returns an empty page) |

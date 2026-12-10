@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Attachment from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/misc/attachment/attachment.stories.tsx).
+ * Attachment from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/misc/attachment/attachment.stories.tsx).
  */
 export interface AttachmentProps {
   /** File name (required). */

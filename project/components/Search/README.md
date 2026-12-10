@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Sizes, States, Placeholder, Clearable, C
 import * as React from 'react';
 
 /**
- * Search from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/search/search.stories.tsx).
+ * Search from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/form/search/search.stories.tsx).
  */
 export interface SearchProps {
   /** Callback triggered when the search is executed (Enter key pressed or button clicked). In autocomplete mode it fires on Enter only when no suggestion is active — a free-text submit. */
@@ -108,9 +108,13 @@ export interface SearchProps {
 
 // Referenced types, resolved one level deep (see the story source for the rest).
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';

@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * DateTimeField from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/date-time-field/date-time-field.stories.tsx).
+ * DateTimeField from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/form/date-time-field/date-time-field.stories.tsx).
  */
 export interface DateTimeFieldProps {
   /** Unique identifier for the input field. */

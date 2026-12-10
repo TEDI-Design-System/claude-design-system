@@ -1,9 +1,10 @@
 import * as React from 'react';
 
 /**
- * Card from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/card/card.stories.tsx).
+ * Card from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/content/card/card.stories.tsx).
  */
 export interface CardProps {
+  /** Card blocks: `Card.Header`, `Card.Content` or `Card.Notification`. */
   children?: React.ReactNode;
   /** Id applied to the root element (forwarded to the underlying `div`). */
   id?: string;
@@ -17,7 +18,9 @@ export interface CardProps {
   border?: CardBorderType;
   /** Card content padding Values can be:<br /> - predefined number value in rems<br /> - object of separated horizontal and vertical number values in rems - object of separated top, right, bottom, left number values in rems */
   padding?: CardContentPadding;
-  /** Background color. */
+  /** Background color. `Card.Content` inherits it from the parent `Card` and falls back to `primary`; `Card.Header` defaults to `brand-primary`. */
+  backgroundColor?: CardBackground;
+  /** **Deprecated.** Use `backgroundColor` instead. */
   background?: CardBackground;
   /** Default breakpoint for SSR, the component is rendered with this breakpoint props on the server-side. */
   defaultServerBreakpoint?: Breakpoint;
@@ -80,4 +83,4 @@ type CardBreakpointProps = {
      * Adds a colored accent border to the top or left of the card (e.g. `top-success-primary`, `left-danger-primary`).
      */
     border?: CardBorderType;
-} & Pick<CardContentProps, 'padding' | 'background'>;
+} & Pick<CardContentProps, 'padding' | 'backgroundColor' | 'background'>;

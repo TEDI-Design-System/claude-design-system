@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Sizes, States, With Hint, Decimal, With 
 import * as React from 'react';
 
 /**
- * NumberField from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/number-field/number-field.stories.tsx).
+ * NumberField from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/form/number-field/number-field.stories.tsx).
  */
 export interface NumberFieldProps {
   /** Initial value of the input field. */

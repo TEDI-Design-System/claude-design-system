@@ -366,6 +366,20 @@ var __dsPreview = (() => {
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, use_scroll_fade_exports);
 
+  // tedi:src/tedi/helpers/hooks/use-scroll-spy.ts
+  var use_scroll_spy_exports = {};
+  __export(use_scroll_spy_exports, {
+    default: () => use_scroll_spy_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(use_scroll_spy_exports, __toESM(require_tedi_namespace()));
+  var ns11 = window.Tedi;
+  var use_scroll_spy_default = ns11["useScrollSpy"] ?? ns11;
+
+  // src/tedi/helpers/index.ts
+  __reExport(helpers_exports, use_scroll_spy_exports);
+
   // tedi:src/tedi/helpers/polymorphic/types.ts
   var types_exports = {};
   __export(types_exports, {
@@ -374,8 +388,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(types_exports, __toESM(require_tedi_namespace()));
-  var ns11 = window.Tedi;
-  var types_default = ns11["types.ts"] ?? ns11;
+  var ns12 = window.Tedi;
+  var types_default = ns12["types.ts"] ?? ns12;
 
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, types_exports);
@@ -388,8 +402,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(icon_exports, __toESM(require_tedi_namespace()));
-  var ns12 = window.Tedi;
-  var icon_default = ns12["Icon"] ?? ns12;
+  var ns13 = window.Tedi;
+  var icon_default = ns13["Icon"] ?? ns13;
 
   // tedi:src/tedi/components/base/typography/heading/heading.tsx
   var heading_exports = {};
@@ -399,8 +413,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(heading_exports, __toESM(require_tedi_namespace()));
-  var ns13 = window.Tedi;
-  var heading_default = ns13["Heading"] ?? ns13;
+  var ns14 = window.Tedi;
+  var heading_default = ns14["Heading"] ?? ns14;
 
   // tedi:src/tedi/components/base/typography/text/text.tsx
   var text_exports = {};
@@ -410,8 +424,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(text_exports, __toESM(require_tedi_namespace()));
-  var ns14 = window.Tedi;
-  var text_default = ns14["Text"] ?? ns14;
+  var ns15 = window.Tedi;
+  var text_default = ns15["Text"] ?? ns15;
 
   // tedi:src/tedi/components/buttons/button/button.tsx
   var button_exports = {};
@@ -421,8 +435,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(button_exports, __toESM(require_tedi_namespace()));
-  var ns15 = window.Tedi;
-  var button_default = ns15["Button"] ?? ns15;
+  var ns16 = window.Tedi;
+  var button_default = ns16["Button"] ?? ns16;
 
   // tedi:src/tedi/components/form/checkbox/checkbox.tsx
   var checkbox_exports = {};
@@ -432,8 +446,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(checkbox_exports, __toESM(require_tedi_namespace()));
-  var ns16 = window.Tedi;
-  var checkbox_default = ns16["Checkbox"] ?? ns16;
+  var ns17 = window.Tedi;
+  var checkbox_default = ns17["Checkbox"] ?? ns17;
 
   // tedi:src/tedi/components/form/textfield/textfield.tsx
   var textfield_exports = {};
@@ -443,8 +457,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(textfield_exports, __toESM(require_tedi_namespace()));
-  var ns17 = window.Tedi;
-  var textfield_default = ns17["TextField"] ?? ns17;
+  var ns18 = window.Tedi;
+  var textfield_default = ns18["TextField"] ?? ns18;
 
   // tedi:src/tedi/components/layout/vertical-spacing/index.ts
   var vertical_spacing_exports = {};
@@ -454,8 +468,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(vertical_spacing_exports, __toESM(require_tedi_namespace()));
-  var ns18 = window.Tedi;
-  var vertical_spacing_default = ns18["VerticalSpacing"] ?? ns18;
+  var ns19 = window.Tedi;
+  var vertical_spacing_default = ns19["VerticalSpacing"] ?? ns19;
 
   // tedi:src/tedi/components/misc/separator/separator.tsx
   var separator_exports = {};
@@ -465,8 +479,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(separator_exports, __toESM(require_tedi_namespace()));
-  var ns19 = window.Tedi;
-  var separator_default = ns19["Separator"] ?? ns19;
+  var ns20 = window.Tedi;
+  var separator_default = ns20["Separator"] ?? ns20;
 
   // tedi:src/tedi/components/navigation/link/link.tsx
   var link_exports = {};
@@ -476,8 +490,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(link_exports, __toESM(require_tedi_namespace()));
-  var ns20 = window.Tedi;
-  var link_default = ns20["Link"] ?? ns20;
+  var ns21 = window.Tedi;
+  var link_default = ns21["Link"] ?? ns21;
 
   // tedi:src/tedi/components/tags/status-badge/status-badge.tsx
   var status_badge_exports = {};
@@ -487,8 +501,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(status_badge_exports, __toESM(require_tedi_namespace()));
-  var ns21 = window.Tedi;
-  var status_badge_default = ns21["StatusBadge"] ?? ns21;
+  var ns22 = window.Tedi;
+  var status_badge_default = ns22["StatusBadge"] ?? ns22;
 
   // tedi:src/tedi/components/content/accordion/accordion.tsx
   var accordion_exports = {};
@@ -498,8 +512,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(accordion_exports, __toESM(require_tedi_namespace()));
-  var ns22 = window.Tedi;
-  var accordion_default = ns22["Accordion"] ?? ns22;
+  var ns23 = window.Tedi;
+  var accordion_default = ns23["Accordion"] ?? ns23;
 
   // src/tedi/components/content/accordion/accordion.stories.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);
@@ -706,7 +720,7 @@ var __dsPreview = (() => {
             accordion_exports.Accordion.Item.Header,
             {
               title: "Pealkiri",
-              beforeTitle: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "account_circle", color: "brand", background: "brand-secondary", size: 16 })
+              beforeTitle: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "account_circle", color: "brand", backgroundColor: "brand-secondary", size: 16 })
             }
           ),
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(accordion_exports.Accordion.Item.Content, { children: contentExample })
@@ -1068,7 +1082,7 @@ var __dsPreview = (() => {
               {
                 title: "Pealkiri",
                 titleLayout: "fill",
-                beforeTitle: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "account_circle", color: "brand", background: "brand-secondary", size: 16 }),
+                beforeTitle: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "account_circle", color: "brand", backgroundColor: "brand-secondary", size: 16 }),
                 afterTitle: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(status_badge_exports.StatusBadge, { color: "neutral", children: "Uus" })
               }
             ),

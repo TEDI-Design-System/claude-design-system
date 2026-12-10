@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Radio from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/radio/radio.stories.tsx).
+ * Radio from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/form/radio/radio.stories.tsx).
  */
 export interface RadioProps {
   /** Visual variant. - `default` — standard indicator + label. - `card` — the whole control renders as a selectable card (indicator, label, optional icon/description). */

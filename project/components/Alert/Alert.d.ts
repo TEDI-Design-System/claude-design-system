@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Alert from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/notifications/alert/alert.stories.tsx).
+ * Alert from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/notifications/alert/alert.stories.tsx).
  */
 export interface AlertProps {
   /** The primary content displayed within the alert. This can include text, links, or other elements. */
@@ -40,9 +40,13 @@ export interface AlertProps {
 // Referenced types, resolved one level deep (see the story source for the rest).
 type AlertType = 'info' | 'success' | 'warning' | 'danger';
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';

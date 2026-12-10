@@ -299,6 +299,20 @@ var __dsPreview = (() => {
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, use_scroll_fade_exports);
 
+  // tedi:src/tedi/helpers/hooks/use-scroll-spy.ts
+  var use_scroll_spy_exports = {};
+  __export(use_scroll_spy_exports, {
+    default: () => use_scroll_spy_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(use_scroll_spy_exports, __toESM(require_tedi_namespace()));
+  var ns11 = window.Tedi;
+  var use_scroll_spy_default = ns11["useScrollSpy"] ?? ns11;
+
+  // src/tedi/helpers/index.ts
+  __reExport(helpers_exports, use_scroll_spy_exports);
+
   // tedi:src/tedi/helpers/polymorphic/types.ts
   var types_exports = {};
   __export(types_exports, {
@@ -307,8 +321,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(types_exports, __toESM(require_tedi_namespace()));
-  var ns11 = window.Tedi;
-  var types_default = ns11["types.ts"] ?? ns11;
+  var ns12 = window.Tedi;
+  var types_default = ns12["types.ts"] ?? ns12;
 
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, types_exports);
@@ -321,8 +335,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(heading_exports, __toESM(require_tedi_namespace()));
-  var ns12 = window.Tedi;
-  var heading_default = ns12["Heading"] ?? ns12;
+  var ns13 = window.Tedi;
+  var heading_default = ns13["Heading"] ?? ns13;
 
   // tedi:src/tedi/components/base/typography/text/text.tsx
   var text_exports = {};
@@ -332,8 +346,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(text_exports, __toESM(require_tedi_namespace()));
-  var ns13 = window.Tedi;
-  var text_default = ns13["Text"] ?? ns13;
+  var ns14 = window.Tedi;
+  var text_default = ns14["Text"] ?? ns14;
 
   // tedi:src/tedi/components/buttons/button/button.tsx
   var button_exports = {};
@@ -343,8 +357,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(button_exports, __toESM(require_tedi_namespace()));
-  var ns14 = window.Tedi;
-  var button_default = ns14["Button"] ?? ns14;
+  var ns15 = window.Tedi;
+  var button_default = ns15["Button"] ?? ns15;
 
   // src/tedi/components/layout/grid/index.ts
   var grid_exports = {};
@@ -359,8 +373,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(row_exports, __toESM(require_tedi_namespace()));
-  var ns15 = window.Tedi;
-  var row_default = ns15["Row"] ?? ns15;
+  var ns16 = window.Tedi;
+  var row_default = ns16["Row"] ?? ns16;
 
   // src/tedi/components/layout/grid/index.ts
   __reExport(grid_exports, row_exports);
@@ -373,8 +387,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(col_exports, __toESM(require_tedi_namespace()));
-  var ns16 = window.Tedi;
-  var col_default = ns16["Col"] ?? ns16;
+  var ns17 = window.Tedi;
+  var col_default = ns17["Col"] ?? ns17;
 
   // src/tedi/components/layout/grid/index.ts
   __reExport(grid_exports, col_exports);
@@ -387,8 +401,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(hide_at_exports, __toESM(require_tedi_namespace()));
-  var ns17 = window.Tedi;
-  var hide_at_default = ns17["HideAt"] ?? ns17;
+  var ns18 = window.Tedi;
+  var hide_at_default = ns18["HideAt"] ?? ns18;
 
   // tedi:src/tedi/components/layout/show-at/show-at.tsx
   var show_at_exports = {};
@@ -398,8 +412,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(show_at_exports, __toESM(require_tedi_namespace()));
-  var ns18 = window.Tedi;
-  var show_at_default = ns18["ShowAt"] ?? ns18;
+  var ns19 = window.Tedi;
+  var show_at_default = ns19["ShowAt"] ?? ns19;
 
   // tedi:src/tedi/components/layout/vertical-spacing/index.ts
   var vertical_spacing_exports = {};
@@ -409,8 +423,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(vertical_spacing_exports, __toESM(require_tedi_namespace()));
-  var ns19 = window.Tedi;
-  var vertical_spacing_default = ns19["VerticalSpacing"] ?? ns19;
+  var ns20 = window.Tedi;
+  var vertical_spacing_default = ns20["VerticalSpacing"] ?? ns20;
 
   // tedi:src/tedi/components/overlays/popover/popover.tsx
   var popover_exports = {};
@@ -420,8 +434,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(popover_exports, __toESM(require_tedi_namespace()));
-  var ns20 = window.Tedi;
-  var popover_default = ns20["Popover"] ?? ns20;
+  var ns21 = window.Tedi;
+  var popover_default = ns21["Popover"] ?? ns21;
 
   // tedi:src/tedi/components/tags/tag/tag.tsx
   var tag_exports = {};
@@ -431,8 +445,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(tag_exports, __toESM(require_tedi_namespace()));
-  var ns21 = window.Tedi;
-  var tag_default = ns21["Tag"] ?? ns21;
+  var ns22 = window.Tedi;
+  var tag_default = ns22["Tag"] ?? ns22;
 
   // tedi:src/tedi/components/navigation/link/link.tsx
   var link_exports = {};
@@ -442,8 +456,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(link_exports, __toESM(require_tedi_namespace()));
-  var ns22 = window.Tedi;
-  var link_default = ns22["Link"] ?? ns22;
+  var ns23 = window.Tedi;
+  var link_default = ns23["Link"] ?? ns23;
 
   // tedi:src/tedi/components/navigation/table-of-contents/table-of-contents.tsx
   var table_of_contents_exports = {};
@@ -453,8 +467,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(table_of_contents_exports, __toESM(require_tedi_namespace()));
-  var ns23 = window.Tedi;
-  var table_of_contents_default = ns23["TableOfContents"] ?? ns23;
+  var ns24 = window.Tedi;
+  var table_of_contents_default = ns24["TableOfContents"] ?? ns24;
 
   // src/tedi/components/navigation/table-of-contents/table-of-contents.stories.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);
@@ -625,55 +639,16 @@ var __dsPreview = (() => {
       docs: { story: { inline: false, height: "30rem" } }
     },
     render: function StickyInLayout2() {
-      const scrollRef = (0, import_react2.useRef)(null);
-      const [activeId, setActiveId] = (0, import_react2.useState)(layoutIds[0]);
+      const [scrollArea, setScrollArea] = (0, import_react2.useState)(null);
       const isMobile = (0, helpers_exports.isBreakpointBelow)((0, helpers_exports.useBreakpoint)(), "lg");
-      (0, import_react2.useEffect)(() => {
-        if (typeof IntersectionObserver === "undefined") return void 0;
-        const container = isMobile ? scrollRef.current : null;
-        if (isMobile && !container) return void 0;
-        const ids = layoutIds;
-        const visibility = /* @__PURE__ */ new Map();
-        const atBottom = () => container ? container.scrollTop + container.clientHeight >= container.scrollHeight - 2 : window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-        const pickActive = () => {
-          if (atBottom()) {
-            setActiveId(ids[ids.length - 1]);
-            return;
-          }
-          const active = ids.find((id) => visibility.get(id));
-          if (active) setActiveId(active);
-        };
-        const observer = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => visibility.set(entry.target.id, entry.isIntersecting));
-            pickActive();
-          },
-          { root: container, rootMargin: "0px 0px -55% 0px" }
-        );
-        ids.forEach((id) => {
-          const el = document.getElementById(id);
-          if (el) observer.observe(el);
-        });
-        const scroller = container ?? window;
-        scroller.addEventListener("scroll", pickActive, { passive: true });
-        return () => {
-          observer.disconnect();
-          scroller.removeEventListener("scroll", pickActive);
-        };
-      }, [isMobile]);
+      const { activeId, scrollToSection } = (0, helpers_exports.useScrollSpy)({
+        ids: layoutIds,
+        scrollContainer: isMobile ? scrollArea : void 0,
+        offset: isMobile ? 32 : 0
+      });
       const selectSection = (id) => (event) => {
         event.preventDefault();
-        const target = document.getElementById(id);
-        if (!target) return;
-        const container = scrollRef.current;
-        const offset = target.getBoundingClientRect().top;
-        if (isMobile && container) {
-          const paddingTop = parseFloat(getComputedStyle(container).paddingTop) || 0;
-          container.scrollTo({ top: container.scrollTop + offset - container.getBoundingClientRect().top - paddingTop });
-        } else {
-          window.scrollTo({ top: window.scrollY + offset });
-        }
-        setActiveId(id);
+        scrollToSection(id);
       };
       const renderItems = (nodes) => nodes.map((node) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(table_of_contents_exports.TableOfContents.Item, { id: node.id, children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(link_exports.Link, { href: `#${node.id}`, underline: false, onClick: selectSection(node.id), children: node.label }),
@@ -702,7 +677,7 @@ var __dsPreview = (() => {
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
             "div",
             {
-              ref: scrollRef,
+              ref: setScrollArea,
               style: { flex: "1 1 auto", minHeight: 0, overflowY: "auto", padding: "2rem" },
               tabIndex: 0,
               role: "region",

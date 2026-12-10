@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Primary, Primary Inverted, Secondary, Se
 import * as React from 'react';
 
 /**
- * Button from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/buttons/button/button.stories.tsx).
+ * Button from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/buttons/button/button.stories.tsx).
  */
 export interface ButtonProps<C extends React.ElementType = 'button'> {
   /** Button children */
@@ -64,9 +64,13 @@ export interface ButtonProps<C extends React.ElementType = 'button'> {
 type ButtonType = 'primary' | 'secondary' | 'neutral' | 'link';
 type ButtonColor = 'default' | 'danger' | 'success' | 'inverted' | 'text';
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';

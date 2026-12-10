@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Cards Example.
 import * as React from 'react';
 
 /**
- * StretchContent from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/misc/stretch-content/stretch-content.stories.tsx).
+ * StretchContent from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/misc/stretch-content/stretch-content.stories.tsx).
  */
 export interface StretchContentProps {
   /** Element that will be stretched within the container. */
@@ -73,7 +73,7 @@ export const CardsExample: StoryObj<Partial<StretchContentProps>> = {
     const card = (title: string, content: JSX.Element) => {
       return (
         <Card>
-          <CardHeader background="brand-primary">
+          <CardHeader backgroundColor="brand-primary">
             <Heading element="h2">{title}</Heading>
           </CardHeader>
           <CardContent>

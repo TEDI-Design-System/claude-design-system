@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Tag from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/tags/tag/tag.stories.tsx).
+ * Tag from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/tags/tag/tag.stories.tsx).
  */
 export interface TagProps {
   /** The content inside the Tag. Typically this will be text or any JSX elements to be displayed. */
@@ -16,7 +16,7 @@ export interface TagProps {
   role?: React.AriaRole;
   /** Determines Tag color When true, the Tag will be styled accordingly and an error icon will be displayed. */
   color?: TagColor;
-  /** Truncates the label when the Tag is width-constrained, revealing the full text in a popover on hover/focus. `end` shows a trailing ellipsis (`Long label…`); `start` shows a leading one (`…label`), keeping the most significant tail (e.g. dates, IDs) visible. `false` never truncates — the label wraps and the Tag keeps its full width. */
+  /** Truncates the label when the Tag is width-constrained, revealing the full text in a tooltip on hover/focus. `end` shows a trailing ellipsis (`Long label…`); `start` shows a leading one (`…label`), keeping the most significant tail (e.g. dates, IDs) visible. `false` never truncates — the label wraps and the Tag keeps its full width. */
   ellipsis?: TagEllipsis;
   /** Additional classes to apply custom styles to the Tag. */
   className?: string;
@@ -64,7 +64,7 @@ type TagBreakpointProps = {
     color?: TagColor;
     /**
      * Truncates the label when the Tag is width-constrained, revealing the full text
-     * in a popover on hover/focus. `end` shows a trailing ellipsis (`Long label…`);
+     * in a tooltip on hover/focus. `end` shows a trailing ellipsis (`Long label…`);
      * `start` shows a leading one (`…label`), keeping the most significant tail
      * (e.g. dates, IDs) visible. `false` never truncates — the label wraps and the
      * Tag keeps its full width.

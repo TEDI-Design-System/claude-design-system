@@ -222,7 +222,7 @@ var __dsPreview = (() => {
       const lorem = /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab ad expedita iste itaque laborum magnam non nulla tempora ullam! A consequuntur dicta et incidunt nisi pariatur sapiente, temporibus unde voluptatem?" });
       const card = (title, content) => {
         return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(card_exports.Card, { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.CardHeader, { background: "brand-primary", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(heading_exports.Heading, { element: "h2", children: title }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.CardHeader, { backgroundColor: "brand-primary", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(heading_exports.Heading, { element: "h2", children: title }) }),
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.CardContent, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(stretch_content_default, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(grid_exports.Row, { direction: "column", gap: 4, children: [
             /* @__PURE__ */ (0, import_jsx_runtime.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(vertical_spacing_exports.VerticalSpacing, { children: content }) }),
             /* @__PURE__ */ (0, import_jsx_runtime.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(button_exports.Button, { children: "Click me" }) })

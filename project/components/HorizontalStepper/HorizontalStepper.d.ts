@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * HorizontalStepper from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/navigation/horizontal-stepper/horizontal-stepper.stories.tsx).
+ * HorizontalStepper from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/navigation/horizontal-stepper/horizontal-stepper.stories.tsx).
  */
 export interface HorizontalStepperProps {
   /** `HorizontalStepper.Item` elements, one per step. */
@@ -9,6 +9,8 @@ export interface HorizontalStepperProps {
   /** Accessible name for the navigation landmark. */
   "aria-label"?: string;
   /** Background style of the stepper track. */
+  backgroundColor?: HorizontalStepperBackground;
+  /** **Deprecated.** Use `backgroundColor` instead. */
   background?: HorizontalStepperBackground;
   /** Collapse labels so only the indicators plus the selected step's label are visible. `true` collapses at every width; a breakpoint (`'sm'`, `'md'`, `'lg'`, `'xl'`, `'xxl'`) collapses only below that breakpoint. */
   compact?: HorizontalStepperCompact;

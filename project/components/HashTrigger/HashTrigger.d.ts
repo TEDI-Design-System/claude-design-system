@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * HashTrigger from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/navigation/hash-trigger/hash-trigger.stories.tsx).
+ * HashTrigger from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/navigation/hash-trigger/hash-trigger.stories.tsx).
  */
 export interface HashTriggerProps {
   /** HashTrigger content. */

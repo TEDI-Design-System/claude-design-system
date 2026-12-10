@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Tooltip from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/overlays/tooltip/tooltip.stories.tsx).
+ * Tooltip from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/overlays/tooltip/tooltip.stories.tsx).
  */
 export interface TooltipProps {
   /** Adds correct event listeners that change the open state. */

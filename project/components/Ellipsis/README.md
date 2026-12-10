@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Responsive Example, Leading Start, Respo
 import * as React from 'react';
 
 /**
- * Ellipsis from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/misc/ellipsis/ellipsis.stories.tsx).
+ * Ellipsis from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/misc/ellipsis/ellipsis.stories.tsx).
  */
 export interface EllipsisProps {
   /** The content to be displayed inside the ellipsis container. */
@@ -17,7 +17,7 @@ export interface EllipsisProps {
   lineClamp?: number;
   /** Where the ellipsis is placed. - `end` — trailing ellipsis, multi-line (clamped by `lineClamp`). - `start` — leading ellipsis, single-line (keeps the end of the text visible, e.g. for file paths or IDs). */
   position?: EllipsisPosition;
-  /** Determines whether a popover should be displayed when the text is truncated. If `true`, hovering over the truncated text will show the full content in a popover. */
+  /** Determines whether a tooltip should be displayed when the text is truncated. If `true`, hovering over or focusing the truncated text will show the full content in a tooltip. */
   popover?: boolean;
   /** Adds a custom CSS class to the Ellipsis element for additional styling or theming purposes */
   className?: string;
@@ -46,7 +46,7 @@ export const Default: Story = {
 };
 
 /**
- * Resize the window to see that the ellipsis and popover appear only when content doesn't fit
+ * Resize the window to see that the ellipsis and tooltip appear only when content doesn't fit
  */
 ```
 
@@ -84,8 +84,8 @@ export const LeadingStart: Story = {
 };
 
 /**
- * Example when popover is shown even when text doesn't ellipse.
- * Use this when you want to show popover always or with custom content
+ * Example when tooltip is shown even when text doesn't ellipse.
+ * Use this when you want to show tooltip always or with custom content
  */
 ```
 
@@ -97,15 +97,15 @@ export const ResponsiveWithCustomPopover: Story = {
     lineClamp: 1,
     popover: false,
     children: (
-      <Popover openWith="hover" focusManager={{ modal: false }}>
-        <Popover.Trigger>
-          <span role="button">
+      <Tooltip>
+        <Tooltip.Trigger>
+          <span>
             Any inline <b>content (even bold)</b>, that is too long for the wrapper
             <span className="text-small"> and dont fit in x number of rows</span>
           </span>
-        </Popover.Trigger>
-        <Popover.Content>Custom popover content, shown also when text doesn&apos;t Ellipse</Popover.Content>
-      </Popover>
+        </Tooltip.Trigger>
+        <Tooltip.Content>Custom tooltip content, shown also when text doesn&apos;t Ellipse</Tooltip.Content>
+      </Tooltip>
     ),
   },
 };
@@ -134,7 +134,7 @@ export const VisualTest: Story = {
         <VisualTestStory story={ResponsiveExample} component={Ellipsis} />
       </VerticalSpacing>
       <VerticalSpacing size={0.5}>
-        <Text modifiers="bold">Responsive with custom popover</Text>
+        <Text modifiers="bold">Responsive with custom tooltip</Text>
         <VisualTestStory story={ResponsiveWithCustomPopover} component={Ellipsis} />
       </VerticalSpacing>
     </VerticalSpacing>

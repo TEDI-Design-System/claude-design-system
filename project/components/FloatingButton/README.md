@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Primary Horizontal, Primary Vertical, Se
 import * as React from 'react';
 
 /**
- * FloatingButton from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/buttons/floating-button/floating-button.stories.tsx).
+ * FloatingButton from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/buttons/floating-button/floating-button.stories.tsx).
  */
 export interface FloatingButtonProps {
   /** Button axis */
@@ -76,9 +76,13 @@ type FloatingButtonOffset = {
 };
 type Breakpoint = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';

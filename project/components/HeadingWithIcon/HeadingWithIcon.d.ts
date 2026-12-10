@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * HeadingWithIcon from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/heading-with-icon/heading-with-icon.stories.tsx).
+ * HeadingWithIcon from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/content/heading-with-icon/heading-with-icon.stories.tsx).
  */
 export interface HeadingWithIconProps {
   /** Heading text */
@@ -35,8 +35,9 @@ export interface HeadingWithIconProps {
   type?: IconType;
   /** Name of material icon https://fonts.google.com/icons */
   name: string;
+  backgroundColor?: undefined;
   background?: undefined;
-  /** Type of display */
+  /** Display mode of the icon. `inline` sizes it to the surrounding text. */
   display?: 'block' | 'inline';
   /** Render a filled variant of the icon */
   filled?: boolean;

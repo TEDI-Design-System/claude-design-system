@@ -640,7 +640,7 @@ var __dsPreview = (() => {
             { label: "K\xFClastuste arv", value: "6" }
           ],
           actions: editButton,
-          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, background: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
+          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, backgroundColor: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
             /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
               text_group_exports.TextGroup.List,
               {
@@ -672,7 +672,7 @@ var __dsPreview = (() => {
             { label: "K\xFClastuste arv", value: "6" }
           ],
           actions: editButton,
-          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, background: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, backgroundColor: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
             text_group_exports.TextGroup.List,
             {
               type: "horizontal",
@@ -699,7 +699,7 @@ var __dsPreview = (() => {
             { label: "K\xFClastuste arv", value: "6" }
           ],
           actions: editButton,
-          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, background: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, backgroundColor: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
             text_group_exports.TextGroup.List,
             {
               type: "vertical",

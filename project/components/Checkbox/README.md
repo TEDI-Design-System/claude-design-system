@@ -10,7 +10,7 @@ Variants (see `preview.html`): Default, Sizes, Hidden Label, With Helper, With T
 import * as React from 'react';
 
 /**
- * Checkbox from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/checkbox/checkbox.stories.tsx).
+ * Checkbox from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/form/checkbox/checkbox.stories.tsx).
  */
 export interface CheckboxProps {
   /** Visual variant. - `default` — standard indicator + label. - `card` — the whole control renders as a selectable card (indicator, label, optional icon/description). */

@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * DateField from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/date-field/date-field.stories.tsx).
+ * DateField from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/form/date-field/date-field.stories.tsx).
  */
 export interface DateFieldProps {
   /** Unique identifier for the date field. */

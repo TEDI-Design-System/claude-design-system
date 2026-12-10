@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Textarea from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/textarea/textarea.stories.tsx).
+ * Textarea from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/form/textarea/textarea.stories.tsx).
  */
 export interface TextareaProps {
   /** Maximum number of characters allowed in the textarea. */
@@ -99,9 +99,13 @@ export interface TextareaProps {
 
 // Referenced types, resolved one level deep (see the story source for the rest).
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';

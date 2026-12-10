@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Pagination from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/navigation/pagination/pagination.stories.tsx).
+ * Pagination from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/navigation/pagination/pagination.stories.tsx).
  */
 export interface PaginationProps {
   /** Total number of pages. */
@@ -35,8 +35,10 @@ export interface PaginationProps {
   /** Number of sibling pages shown on either side of the current page. */
   siblingCount?: number;
   /** Background variant. `transparent` removes the surface fill — use it when pagination sits on a non-white container. Border behaviour is controlled separately via `borders`. */
+  backgroundColor?: PaginationBackground;
+  /** **Deprecated.** Use `backgroundColor` instead. */
   background?: PaginationBackground;
-  /** Where the separator border is drawn around the pagination strip: - `'top'` (default) — separator above only (typical "table then pager" layout). - `'both'` — separator above and below (split layout where the pager is sandwiched between content rows, e.g. a fixed header table + a footer beneath the pager). - `'none'` — borderless, for embedded contexts where the outer container already provides framing. Ignored when `background='transparent'` — that variant is always borderless. */
+  /** Where the separator border is drawn around the pagination strip: - `'top'` (default) — separator above only (typical "table then pager" layout). - `'both'` — separator above and below (split layout where the pager is sandwiched between content rows, e.g. a fixed header table + a footer beneath the pager). - `'none'` — borderless, for embedded contexts where the outer container already provides framing. Ignored when `backgroundColor='transparent'` — that variant is always borderless. */
   borders?: PaginationBorders;
   /** Keep the Previous / Next buttons visible even when they would be disabled (Previous on the first page, Next on the last). Default `false` drops the disabled edge button entirely — compact layout. Set `true` to keep both buttons rendered (disabled) at the edges so the pager width stays stable. */
   showPrevNextButtons?: boolean;
@@ -130,6 +132,11 @@ type PaginationBreakpointProps = {
      * separately via `borders`.
      * @default white
      */
+    backgroundColor?: PaginationBackground;
+    /**
+     * **Deprecated.** Use `backgroundColor` instead.
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: PaginationBackground;
     /**
      * Where the separator border is drawn around the pagination strip:
@@ -141,7 +148,7 @@ type PaginationBreakpointProps = {
      * - `'none'` — borderless, for embedded contexts where the outer container
      *   already provides framing.
      *
-     * Ignored when `background='transparent'` — that variant is always borderless.
+     * Ignored when `backgroundColor='transparent'` — that variant is always borderless.
      * @default top
      */
     borders?: PaginationBorders;

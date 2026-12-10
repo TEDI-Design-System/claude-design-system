@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Sizes, States, With Hint, Password, Pass
 import * as React from 'react';
 
 /**
- * TextField from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/textfield/textfield.stories.tsx).
+ * TextField from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/form/textfield/textfield.stories.tsx).
  */
 export interface TextFieldProps {
   /** Unique identifier for the text field. Required for accessibility (associates label, helper text, and input). Also used to generate `aria-describedby` and helper IDs automatically. */
@@ -122,9 +122,13 @@ interface FeedbackTextProps {
     position?: FeedbackTextPosition;
 }
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';

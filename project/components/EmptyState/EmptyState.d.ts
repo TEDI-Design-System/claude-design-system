@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * EmptyState from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/empty-state/empty-state.stories.tsx).
+ * EmptyState from @tedi-design-system/react@21.1.0-rc.4 (stories: ./src/tedi/components/content/empty-state/empty-state.stories.tsx).
  */
 export interface EmptyStateProps {
   /** Container variant — matches the Figma "Types" section. - `'separate'` (default) — full border + radius, stands on its own. - `'attached'` — top border omitted so the block sits flush beneath a preceding card or table (same width + same bottom-radius). - `'inside'` — no border, no radius; intended to be placed inside another container such as a `<Card>` or `<Table>`. */
@@ -24,9 +24,13 @@ export interface EmptyStateProps {
 type EmptyStateType = 'separate' | 'attached' | 'inside';
 type EmptyStateSize = 'default' | 'small';
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';
