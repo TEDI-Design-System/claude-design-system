@@ -10,7 +10,7 @@ Variants (see `preview.html`): Radio, Radio Row, Checkbox, Checkbox Row, Radio C
 import * as React from 'react';
 
 /**
- * ChoiceGroup from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/choice-group/choice-group.stories.tsx).
+ * ChoiceGroup from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/form/choice-group/choice-group.stories.tsx).
  */
 export interface ChoiceGroupProps {
   id: string;
@@ -36,12 +36,12 @@ export interface ChoiceGroupProps {
   size?: 'small' | 'default';
   /** Indicates whether the input field is required. If set to `true`, the required indicator (if provided) will be displayed next to the label. */
   required?: boolean;
-  /** Controls the visibility of the label. Use `true` to hide the label visually while maintaining its space in the layout, or use 'keep-space' to hide it without collapsing the space it occupies. */
+  /** Hides the label visually while keeping it available to screen readers. Use `'keep-space'` to also keep the line it takes in the layout. */
   hideLabel?: boolean | 'keep-space';
   /** Renders the label as a `<span>` instead of a `<label>` element. This is useful when the `Form` component already handles labels internally. */
   renderWithoutLabel?: boolean;
   /** Tooltip content to display when hovering over the info button. If provided, an info button with a tooltip will be rendered. */
-  tooltip?: React.ReactNode;
+  tooltip?: ReactNode;
   /** Additional props forwarded to the underlying `Label` component. Use `modifiers` to control how the label text wraps or breaks (e.g. `{ modifiers: 'nowrap' }`) so long labels don't distort the form layout. Breakpoint keys are supported for responsive wrapping (e.g. `{ modifiers: 'nowrap', sm: { modifiers: 'break-word' } }`). */
   labelProps?: LabelModifierProps;
   /** Default breakpoint for SSR, the component is rendered with this breakpoint props on the server-side. */
@@ -141,7 +141,7 @@ type LabelModifierProps = BreakpointSupport<{
     modifiers?: LabelModifiers[] | LabelModifiers;
 }>;
 type Breakpoint = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
-interface ChoiceGroupAllProps extends Omit<FormLabelProps, 'id' | 'label'> {
+interface ChoiceGroupAllProps extends Omit<FormFieldLabelProps, 'id' | 'label'> {
     id: string;
     items: ExtendedChoiceGroupItemProps[];
     name: string;

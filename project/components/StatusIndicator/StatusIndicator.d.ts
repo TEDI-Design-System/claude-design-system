@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * StatusIndicator from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/tags/status-indicator/status-indicator.stories.tsx).
+ * StatusIndicator from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/tags/status-indicator/status-indicator.stories.tsx).
  */
 export interface StatusIndicatorProps {
   /** The status type, which determines the indicator color. */

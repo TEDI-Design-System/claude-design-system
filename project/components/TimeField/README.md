@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Sizes, States, Field Options, Value Type
 import * as React from 'react';
 
 /**
- * TimeField from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/time-field/time-field.stories.tsx).
+ * TimeField from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/form/time-field/time-field.stories.tsx).
  */
 export interface TimeFieldProps {
   /** Unique identifier for the input field. */
@@ -63,7 +63,7 @@ export interface TimeFieldProps {
 }
 
 // Referenced types, resolved one level deep (see the story source for the rest).
-interface TextFieldProps extends BreakpointSupport<TextFieldBreakpointProps>, Omit<FormLabelProps, 'size' | 'id' | 'label'> {
+interface TextFieldProps extends BreakpointSupport<TextFieldBreakpointProps>, Omit<FormFieldLabelProps, 'size' | 'id' | 'label'> {
     /**
      * Unique identifier for the text field.
      *

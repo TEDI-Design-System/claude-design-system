@@ -96,7 +96,8 @@ var __dsPreview = (() => {
     InfoButtonStory: () => InfoButtonStory2,
     Required: () => Required2,
     RequiredBold: () => RequiredBold2,
-    VisualTest: () => VisualTest2
+    VisualTest: () => VisualTest2,
+    VisuallyHidden: () => VisuallyHidden2
   });
   init_define_import_meta_env();
   init_define_process_env();
@@ -112,6 +113,7 @@ var __dsPreview = (() => {
     Required: () => Required,
     RequiredBold: () => RequiredBold,
     VisualTest: () => VisualTest,
+    VisuallyHidden: () => VisuallyHidden,
     default: () => label_stories_default
   });
   init_define_import_meta_env();
@@ -152,6 +154,50 @@ var __dsPreview = (() => {
   var ns = window.Tedi;
   var text_default = ns["Text"] ?? ns;
 
+  // tedi:src/tedi/components/form/field/field.tsx
+  var field_exports = {};
+  __export(field_exports, {
+    default: () => field_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(field_exports, __toESM(require_tedi_namespace()));
+  var ns2 = window.Tedi;
+  var field_default = ns2["Field"] ?? ns2;
+
+  // src/tedi/components/layout/grid/index.ts
+  var grid_exports = {};
+  init_define_import_meta_env();
+  init_define_process_env();
+
+  // tedi:src/tedi/components/layout/grid/row.tsx
+  var row_exports = {};
+  __export(row_exports, {
+    default: () => row_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(row_exports, __toESM(require_tedi_namespace()));
+  var ns3 = window.Tedi;
+  var row_default = ns3["Row"] ?? ns3;
+
+  // src/tedi/components/layout/grid/index.ts
+  __reExport(grid_exports, row_exports);
+
+  // tedi:src/tedi/components/layout/grid/col.tsx
+  var col_exports = {};
+  __export(col_exports, {
+    default: () => col_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(col_exports, __toESM(require_tedi_namespace()));
+  var ns4 = window.Tedi;
+  var col_default = ns4["Col"] ?? ns4;
+
+  // src/tedi/components/layout/grid/index.ts
+  __reExport(grid_exports, col_exports);
+
   // tedi:src/tedi/components/layout/vertical-spacing/index.ts
   var vertical_spacing_exports = {};
   __export(vertical_spacing_exports, {
@@ -160,8 +206,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(vertical_spacing_exports, __toESM(require_tedi_namespace()));
-  var ns2 = window.Tedi;
-  var vertical_spacing_default = ns2["VerticalSpacing"] ?? ns2;
+  var ns5 = window.Tedi;
+  var vertical_spacing_default = ns5["VerticalSpacing"] ?? ns5;
 
   // tedi:src/tedi/components/content/label/label.tsx
   var label_exports = {};
@@ -171,8 +217,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(label_exports, __toESM(require_tedi_namespace()));
-  var ns3 = window.Tedi;
-  var label_default = ns3["Label"] ?? ns3;
+  var ns6 = window.Tedi;
+  var label_default = ns6["Label"] ?? ns6;
 
   // src/tedi/components/content/label/label.stories.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);
@@ -192,7 +238,7 @@ var __dsPreview = (() => {
       },
       design: {
         type: "figma",
-        url: "https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-READY-(work-in-progress)?node-id=2137-19322&m=dev"
+        url: "https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-READY-(work-in-progress)?node-id=5797-117046&m=dev"
       }
     }
   };
@@ -252,6 +298,15 @@ var __dsPreview = (() => {
       isSmall: true
     }
   };
+  var VisuallyHidden = () => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { cols: 3, children: [
+    { caption: "Visible", visuallyHidden: false },
+    { caption: 'visuallyHidden: "reserve-space"', visuallyHidden: "reserve-space" },
+    { caption: "visuallyHidden: true", visuallyHidden: true }
+  ].map(({ caption, visuallyHidden }, index) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { element: "p", modifiers: "bold", children: caption }),
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(label_exports.Label, { htmlFor: `visually-hidden-${index}`, visuallyHidden, children: "Toimeaine" }) }),
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(field_exports.Field, { id: `visually-hidden-${index}` })
+  ] }, caption)) });
   var visualTestVariants = [
     { label: "Default", story: Default },
     { label: "Required field", story: Required },
@@ -259,7 +314,8 @@ var __dsPreview = (() => {
     { label: "Bold required field", story: RequiredBold },
     { label: "Info button", story: InfoButtonStory },
     { label: "Small", story: DefaultSmall },
-    { label: "Small bold", story: DefaultSmallBold }
+    { label: "Small bold", story: DefaultSmallBold },
+    { label: "Visually hidden", story: { render: VisuallyHidden } }
   ];
   var VisualTest = {
     tags: ["!dev", "!autodocs"],
@@ -326,6 +382,7 @@ var __dsPreview = (() => {
   var InfoButtonStory2 = compose(label_stories_exports, "InfoButtonStory", G, B);
   var DefaultSmall2 = compose(label_stories_exports, "DefaultSmall", G, B);
   var DefaultSmallBold2 = compose(label_stories_exports, "DefaultSmallBold", G, B);
+  var VisuallyHidden2 = compose(label_stories_exports, "VisuallyHidden", G, B);
   var VisualTest2 = compose(label_stories_exports, "VisualTest", G, B);
   return __toCommonJS(Label_preview_exports);
 })();

@@ -1,6 +1,6 @@
 Button from @tedi-design-system/react. Use via `window.Tedi.Button` (the bundle is `components/bundle.js`). Wrap the tree in `<ThemeProvider>` (full provider chain in README.md: components read theme and i18n from that context).
 
-Variants (see `preview.html`): Default, Primary, Primary Inverted, Secondary, Secondary Inverted, Neutral, Neutral Inverted, Success, Danger, Danger Neutral, Extra Small Icon Only, No Style Template, Full Width, Responsive Button, Long Text Button That Wraps Into Multiple Lines, Visual Type Link, Visual Test.
+Variants (see `preview.html`): Default, Primary, Primary Inverted, Secondary, Secondary Inverted, Neutral, Neutral Inverted, Success, Danger, Danger Neutral, Loading, Extra Small Icon Only, No Style Template, Full Width, Responsive Button, Long Text Button That Wraps Into Multiple Lines, Visual Type Link, Visual Test.
 
 ## Props
 
@@ -8,19 +8,19 @@ Variants (see `preview.html`): Default, Primary, Primary Inverted, Secondary, Se
 import * as React from 'react';
 
 /**
- * Button from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/buttons/button/button.stories.tsx).
+ * Button from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/buttons/button/button.stories.tsx).
  */
 export interface ButtonProps<C extends React.ElementType = 'button'> {
+  /** Button visual type. Defaults to `primary` on Button and `link` on Link. */
+  visualType?: T;
+  /** Color scheme of the button. Allowed colors depend on `visualType`: primary: default, success, danger, inverted; secondary: default, inverted; neutral: default, danger, inverted; link: default, inverted, text. */
+  color?: ButtonColorByType[T];
   /** Button children */
   children: React.ReactNode;
   /** Additional custom class name. */
   className?: string;
-  /** Button visual type */
-  visualType?: ButtonType;
   /** If button should take all the space it has */
   fullWidth?: boolean;
-  /** Color scheme of the button. The 'text' value is only supported when visualType is 'link'. */
-  color?: ButtonColor;
   /** Button size. The 'extra-small' size is only intended for icon-only buttons (use with the `icon` prop). */
   size?: 'default' | 'small' | 'extra-small';
   /** Name of the icon when button only has an icon in it. */
@@ -35,8 +35,10 @@ export interface ButtonProps<C extends React.ElementType = 'button'> {
   isHovered?: boolean;
   /** If button is active and should keep it's active state. */
   isActive?: boolean;
-  /** If button is in loading state and should show spinner. When isLoading is true, button does not trigger onClick event. */
+  /** Shows a spinner and blocks activation: `onClick` is not called, forms don't submit and links don't navigate. The button stays focusable. Screen readers hear the loading label when the focused button switches into this state (needs `AccessibilityProvider`, built into `Layout`), and as the button's description when it is focused while loading. */
   isLoading?: boolean;
+  /** What screen readers hear while `isLoading`. Say what is happening, e.g. "Saving". */
+  loadingLabel?: string;
   /** Skip applying button/link styles Useful when you just want to use Button or Link logic without the styles In this case icon, iconLeft and iconRight are ignored */
   noStyle?: boolean;
   /** Internal use only */
@@ -61,19 +63,27 @@ export interface ButtonProps<C extends React.ElementType = 'button'> {
 // Also accepts 269 standard React / HTML attributes of its root element.
 
 // Referenced types, resolved one level deep (see the story source for the rest).
-type ButtonType = 'primary' | 'secondary' | 'neutral' | 'link';
-type ButtonColor = 'default' | 'danger' | 'success' | 'inverted' | 'text';
+type ButtonColorByType = {
+    primary: 'default' | 'success' | 'danger' | 'inverted';
+    secondary: 'default' | 'inverted';
+    neutral: 'default' | 'danger' | 'inverted';
+    link: 'default' | 'inverted' | 'text';
+};
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';
 }
 type PolymorphicRef<C extends React.ElementType> = React.ComponentPropsWithRef<C>['ref'];
 type Breakpoint = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
-type ButtonContentProps<C extends React.ElementType, P extends Record<string, UnknownType>, A> = PolymorphicComponentPropWithRef<AllowedHTMLTags<C, A>, {
+type ButtonContentProps<C extends React.ElementType, P extends Record<string, UnknownType>, A, D extends ButtonType = 'primary'> = PolymorphicComponentPropWithRef<AllowedHTMLTags<C, A>, ButtonVisualProps<D> & {
     /**
      * Button children
      */
@@ -83,19 +93,9 @@ type ButtonContentProps<C extends React.ElementType, P extends Record<string, Un
      */
     className?: string;
     /**
-     * Button visual type
-     * @default primary
-     */
-    visualType?: ButtonType;
-    /**
      * If button should take all the space it has
      */
     fullWidth?: boolean;
-    /**
-     * Color scheme of the button. The 'text' value is only supported when visualType is 'link'.
-     * @default default
-     */
-    color?: ButtonColor;
     /**
      * Button size. The 'extra-small' size is only intended for icon-only buttons (use with the `icon` prop).
      */
@@ -125,11 +125,18 @@ type ButtonContentProps<C extends React.ElementType, P extends Record<string, Un
      */
     isActive?: boolean;
     /**
-     * If button is in loading state and should show spinner.
-     * When isLoading is true, button does not trigger onClick event.
+     * Shows a spinner and blocks activation: `onClick` is not called, forms don't submit and links
+     * don't navigate. The button stays focusable. Screen readers hear the loading label when the
+     * focused button switches into this state (needs `AccessibilityProvider`,
+     * built into `Layout`), and as the button's description when it is focused while loading.
      * @default false
      */
     isLoading?: boolean;
+    /**
+     * What screen readers hear while `isLoading`. Say what is happening, e.g. "Saving".
+     * @default the `button.loading` label
+     */
+    loadingLabel?: string;
     /**
      * Skip applying button/link styles
      * Useful when you just want to use Button or Link logic without the styles
@@ -194,7 +201,7 @@ export const Primary: StoryObj<TemplateMultipleProps> = {
     pseudo: {
       hover: '#Hover',
       active: '#Active',
-      focus: '#Focus',
+      focusVisible: '#Focus',
     },
   },
 };
@@ -215,7 +222,7 @@ export const PrimaryInverted: StoryObj<TemplateMultipleProps> = {
     pseudo: {
       hover: '#Hover',
       active: '#Active',
-      focus: '#Focus',
+      focusVisible: '#Focus',
     },
   },
   globals: { backgrounds: { value: 'brand' } },
@@ -235,7 +242,7 @@ export const Secondary: StoryObj<TemplateMultipleProps> = {
     pseudo: {
       hover: '#Hover',
       active: '#Active',
-      focus: '#Focus',
+      focusVisible: '#Focus',
     },
   },
 };
@@ -256,7 +263,7 @@ export const SecondaryInverted: StoryObj<TemplateMultipleProps> = {
     pseudo: {
       hover: '#Hover',
       active: '#Active',
-      focus: '#Focus',
+      focusVisible: '#Focus',
     },
   },
   globals: { backgrounds: { value: 'brand' } },
@@ -276,7 +283,7 @@ export const Neutral: StoryObj<TemplateMultipleProps> = {
     pseudo: {
       hover: '#Hover',
       active: '#Active',
-      focus: '#Focus',
+      focusVisible: '#Focus',
     },
   },
 };

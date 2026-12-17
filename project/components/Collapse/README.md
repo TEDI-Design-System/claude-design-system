@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Icon Only, Secondary Arrow, Inverted, Wi
 import * as React from 'react';
 
 /**
- * Collapse from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/collapse/collapse.stories.tsx).
+ * Collapse from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/content/collapse/collapse.stories.tsx).
  */
 export interface CollapseProps {
   /** Unique identifier for the collapse content. Used for ARIA attributes like `aria-controls`. */
@@ -29,6 +29,8 @@ export interface CollapseProps {
   controlsId?: string;
   /** Whether the disclosed content panel is exposed as a `region` landmark (`role="region"` + `aria-labelledby`). Turn this **off** for repeated or nested disclosures such as navigation sub-menus, where many labelled regions pollute the landmark map and collide (axe `landmark-unique`); the `aria-expanded` toggle already conveys the relationship. */
   contentAsRegion?: boolean;
+  /** Wraps the toggle button in a heading of this level (the WAI-ARIA accordion pattern). The label comes from `openText` / `closeText`, and `title` is not rendered. There is no `h1`: that is for the page title. */
+  headingLevel?: 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
   /** Whether the collapse should be initially open (uncontrolled mode) This is ignored when `open` and `onToggle` are provided */
   defaultOpen?: boolean;
   /** Controls the open/closed state of the collapse (controlled mode) Should be used together with `onToggle` */

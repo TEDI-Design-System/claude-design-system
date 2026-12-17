@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, In Label Row.
 import * as React from 'react';
 
 /**
- * InfoTooltip from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/overlays/tooltip/info-tooltip.stories.tsx).
+ * InfoTooltip from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/overlays/tooltip/info-tooltip.stories.tsx).
  */
 export interface InfoTooltipProps {
   /** Tooltip content shown when the info button is hovered or focused. */

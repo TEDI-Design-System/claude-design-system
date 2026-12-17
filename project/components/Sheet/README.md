@@ -1,8 +1,8 @@
 Sheet from @tedi-design-system/react. Use via `window.Tedi.Sheet` (the bundle is `components/bundle.js`). Wrap the tree in `<ThemeProvider>` (full provider chain in README.md: components read theme and i18n from that context).
 
-Sub-components: `Sheet.Trigger`, `Sheet.Content`, `Sheet.Header`, `Sheet.Body`, `Sheet.Footer`, `Sheet.Closer`.
+Sub-components: `Sheet.Trigger`, `Sheet.Content`, `Sheet.Header`, `Sheet.Body`, `Sheet.Footer`, `Sheet.Closer`, `Sheet.Group`.
 
-Variants (see `preview.html`): Default, Actions Slot, Corner Radius, Header Variant, Header Type, Docked Peek, Snap Points, Keep Mounted, Controlled, Controlled Collapse, Content Navigation, Scrollable Content, Padding, Footer Alignment, Open For Visual Test, Open Brand For Visual Test, Open Small For Visual Test, Open Without Handle For Visual Test, Collapsed For Visual Test, Open Snap Point For Visual Test, Open Scrollable For Visual Test.
+Variants (see `preview.html`): Default, Actions Slot, Corner Radius, Header Variant, Header Type, Docked Peek, Multiple Sheets, Multiple Sheets Docked, Snap Points, Keep Mounted, Controlled, Controlled Collapse, Content Navigation, Scrollable Content, Padding, Footer Alignment, Open For Visual Test, Open Brand For Visual Test, Open Small For Visual Test, Open Without Handle For Visual Test, Collapsed For Visual Test, Multiple Sheets For Visual Test, Multiple Sheets Docked For Visual Test, Multiple Sheets Brand Center For Visual Test, Multiple Sheets Docked Brand Center For Visual Test, Open Snap Point For Visual Test, Open Scrollable For Visual Test.
 
 ## Props
 
@@ -10,7 +10,7 @@ Variants (see `preview.html`): Default, Actions Slot, Corner Radius, Header Vari
 import * as React from 'react';
 
 /**
- * Sheet from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/overlays/sheet/sheet.stories.tsx).
+ * Sheet from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/overlays/sheet/sheet.stories.tsx).
  */
 export interface SheetProps {
   /** `Sheet.Trigger`, `Sheet.Content` and any other content. */
@@ -21,9 +21,9 @@ export interface SheetProps {
   open?: boolean;
   /** Called whenever the sheet requests to open or close (trigger click, backdrop, Escape, close button). Required to react to changes in controlled mode. */
   onToggle?: (open: boolean) => void;
-  /** Close the sheet when the backdrop is clicked. */
+  /** Close the sheet when the backdrop is clicked. Ignored while the sheet is collapsed in a `Sheet.Group`. */
   closeOnBackdropClick?: boolean;
-  /** Close the sheet when Escape is pressed. */
+  /** Close the sheet when Escape is pressed. While collapsed, only when focus is inside the sheet. */
   closeOnEscape?: boolean;
   /** Initial collapsed state for uncontrolled usage. The sheet returns to this state each time it opens. */
   defaultCollapsed?: boolean;
@@ -91,7 +91,6 @@ export const Default: StoryObj = {
 
 ```tsx
 export const ActionsSlot: Story = {
-  name: 'Actions slot',
   render: () =>
     exampleRow([
       {
@@ -131,7 +130,6 @@ export const ActionsSlot: Story = {
 
 ```tsx
 export const CornerRadius: Story = {
-  name: 'Corner radius',
   render: () =>
     exampleRow([
       ...(
@@ -166,7 +164,6 @@ export const CornerRadius: Story = {
 
 ```tsx
 export const HeaderVariant: Story = {
-  name: 'Header variant',
   render: () =>
     exampleRow([
       {
@@ -196,7 +193,6 @@ export const HeaderVariant: Story = {
 
 ```tsx
 export const HeaderType: Story = {
-  name: 'Header type',
   render: () => (
     <VerticalSpacing size={2}>
       {exampleGroup('Default', [
@@ -235,6 +231,7 @@ export const HeaderType: Story = {
           caption: 'Heading left',
           content: headerExample('sheet-type-no-close', <Sheet.Header title="Seaded" variant="default" />),
         },
+        {
 // …
 ```
 
@@ -242,7 +239,6 @@ export const HeaderType: Story = {
 
 ```tsx
 export const DockedPeek: Story = {
-  name: 'Docked peek',
   render: () => (
     <Sheet {...dockedSheetProps}>
       <Sheet.Trigger>
@@ -256,18 +252,10 @@ export const DockedPeek: Story = {
     </Sheet>
   ),
 };
-
-/**
- * Set `snapPoints={[0.4, 0.9]}` on `Sheet.Content` to let the sheet settle at 40% or 90% of the viewport height.
- *
- * - Drag the handle and release to snap to the nearest height.
- * - Drag far enough below the lowest point to close the sheet.
- * - Collapse the sheet to show only its header; expanding restores the previous snap point.
- */
 ```
 
 Full story source: `src/tedi/components/overlays/sheet/sheet.stories.tsx`.
 
 ## Related
 
-`Icon`, `Text`, `Button`, `Accordion`, `TextGroup`, `Checkbox`, `ChoiceGroup`, `DateField`, `Search`, `TextField`, `TimeField`, `VerticalSpacing`, `Separator`, `Tag`
+`Icon`, `Heading`, `Text`, `Button`, `ClosingButton`, `Accordion`, `TextGroup`, `Checkbox`, `ChoiceGroup`, `DateField`, `Radio`, `Search`, `TextField`, `TimeField`, `VerticalSpacing`, `Separator`, `Tag`

@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Size, States, Field Options, Predefined 
 import * as React from 'react';
 
 /**
- * DateTimeField from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/date-time-field/date-time-field.stories.tsx).
+ * DateTimeField from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/form/date-time-field/date-time-field.stories.tsx).
  */
 export interface DateTimeFieldProps {
   /** Unique identifier for the input field. */
@@ -93,7 +93,7 @@ export interface DateTimeFieldProps {
 }
 
 // Referenced types, resolved one level deep (see the story source for the rest).
-interface TextFieldProps extends BreakpointSupport<TextFieldBreakpointProps>, Omit<FormLabelProps, 'size' | 'id' | 'label'> {
+interface TextFieldProps extends BreakpointSupport<TextFieldBreakpointProps>, Omit<FormFieldLabelProps, 'size' | 'id' | 'label'> {
     /**
      * Unique identifier for the text field.
      *

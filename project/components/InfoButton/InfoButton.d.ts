@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * InfoButton from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/buttons/info-button/info-button.stories.tsx).
+ * InfoButton from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/buttons/info-button/info-button.stories.tsx).
  */
 export interface InfoButtonProps {
   /** If true, applies a small size to the InfoButton */
@@ -20,8 +20,6 @@ export interface InfoButtonProps {
   defaultServerBreakpoint?: Breakpoint;
   /** Render as custom component */
   as?: C;
-  /** Button visual type */
-  visualType?: ButtonType;
   /** If button should take all the space it has */
   fullWidth?: boolean;
   /** Name of the icon when button only has an icon in it. */
@@ -36,14 +34,18 @@ export interface InfoButtonProps {
   isHovered?: boolean;
   /** If button is active and should keep it's active state. */
   isActive?: boolean;
-  /** If button is in loading state and should show spinner. When isLoading is true, button does not trigger onClick event. */
+  /** Shows a spinner and blocks activation: `onClick` is not called, forms don't submit and links don't navigate. The button stays focusable. Screen readers hear the loading label when the focused button switches into this state (needs `AccessibilityProvider`, built into `Layout`), and as the button's description when it is focused while loading. */
   isLoading?: boolean;
+  /** What screen readers hear while `isLoading`. Say what is happening, e.g. "Saving". */
+  loadingLabel?: string;
   /** Skip applying button/link styles Useful when you just want to use Button or Link logic without the styles In this case icon, iconLeft and iconRight are ignored */
   noStyle?: boolean;
   /** Internal use only */
   renderWrapperElement?: unknown;
   /** Automatically show tooltip for icon-only buttons. */
   showTooltip?: boolean;
+  /** Button visual type. Defaults to `primary` on Button and `link` on Link. */
+  visualType?: T;
   /** Button type */
   type?: 'submit' | 'button' | 'reset';
   /** Skips form's browser validation */
@@ -54,11 +56,14 @@ export interface InfoButtonProps {
 
 // Referenced types, resolved one level deep (see the story source for the rest).
 type Breakpoint = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
-type ButtonType = 'primary' | 'secondary' | 'neutral' | 'link';
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';

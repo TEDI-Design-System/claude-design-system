@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Sheet from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/overlays/sheet/sheet.stories.tsx).
+ * Sheet from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/overlays/sheet/sheet.stories.tsx).
  */
 export interface SheetProps {
   /** `Sheet.Trigger`, `Sheet.Content` and any other content. */
@@ -12,9 +12,9 @@ export interface SheetProps {
   open?: boolean;
   /** Called whenever the sheet requests to open or close (trigger click, backdrop, Escape, close button). Required to react to changes in controlled mode. */
   onToggle?: (open: boolean) => void;
-  /** Close the sheet when the backdrop is clicked. */
+  /** Close the sheet when the backdrop is clicked. Ignored while the sheet is collapsed in a `Sheet.Group`. */
   closeOnBackdropClick?: boolean;
-  /** Close the sheet when Escape is pressed. */
+  /** Close the sheet when Escape is pressed. While collapsed, only when focus is inside the sheet. */
   closeOnEscape?: boolean;
   /** Initial collapsed state for uncontrolled usage. The sheet returns to this state each time it opens. */
   defaultCollapsed?: boolean;

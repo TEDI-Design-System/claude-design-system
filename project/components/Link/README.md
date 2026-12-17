@@ -76,19 +76,19 @@ Variants (see `preview.html`): Default, Sizes, Colors, Default Underlined, Defau
 import * as React from 'react';
 
 /**
- * Link from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/navigation/link/link.stories.tsx).
+ * Link from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/navigation/link/link.stories.tsx).
  */
 export interface LinkProps<C extends React.ElementType = 'a'> {
+  /** Button visual type. Defaults to `primary` on Button and `link` on Link. */
+  visualType?: T;
+  /** Color scheme of the button. Allowed colors depend on `visualType`: primary: default, success, danger, inverted; secondary: default, inverted; neutral: default, danger, inverted; link: default, inverted, text. */
+  color?: ButtonColorByType[T];
   /** Button children */
   children: React.ReactNode;
   /** Additional custom class name. */
   className?: string;
-  /** Button visual type */
-  visualType?: ButtonType;
   /** If button should take all the space it has */
   fullWidth?: boolean;
-  /** Color scheme of the button. The 'text' value is only supported when visualType is 'link'. */
-  color?: ButtonColor;
   /** Button size. The 'extra-small' size is only intended for icon-only buttons (use with the `icon` prop). */
   size?: 'default' | 'small' | 'extra-small';
   /** Name of the icon when button only has an icon in it. */
@@ -103,8 +103,10 @@ export interface LinkProps<C extends React.ElementType = 'a'> {
   isHovered?: boolean;
   /** If button is active and should keep it's active state. */
   isActive?: boolean;
-  /** If button is in loading state and should show spinner. When isLoading is true, button does not trigger onClick event. */
+  /** Shows a spinner and blocks activation: `onClick` is not called, forms don't submit and links don't navigate. The button stays focusable. Screen readers hear the loading label when the focused button switches into this state (needs `AccessibilityProvider`, built into `Layout`), and as the button's description when it is focused while loading. */
   isLoading?: boolean;
+  /** What screen readers hear while `isLoading`. Say what is happening, e.g. "Saving". */
+  loadingLabel?: string;
   /** Skip applying button/link styles Useful when you just want to use Button or Link logic without the styles In this case icon, iconLeft and iconRight are ignored */
   noStyle?: boolean;
   /** Internal use only */
@@ -118,33 +120,110 @@ export interface LinkProps<C extends React.ElementType = 'a'> {
   ref?: PolymorphicRef<C>;
   /** Default breakpoint for SSR, the component is rendered with this breakpoint props on the server-side. */
   defaultServerBreakpoint?: Breakpoint;
-  sm?: Partial<{ children: React.ReactNode; className?: string; visualType?: ButtonType; fullWidth?: boolean; color?: ButtonColor; size?: "default" | "small" | "extra-small"; icon?: string | IconWithoutBackgroundProps; iconLeft?: string | IconWithoutBackgroundProps; iconRight?: string | IconWithoutBackgroundProps; underline?: boolean; isHovered?: boolean; isActive?: boolean; isLoading?: boolean; noStyle?: boolean; renderWrapperElement?: unknown; showTooltip?: boolean; } & InternalLinkProps & { as?: AllowedHTMLTags<C, AllowedTags>; } & Omit<React.PropsWithoutRef<React.ComponentProps<AllowedHTMLTags<C, AllowedTags>>>, "children" | "className" | "color" | "as" | "visualType" | "fullWidth" | "size" | "icon" | "iconLeft" | "iconRight" | "underline" | "isHovered" | "isActive" | "isLoading" | "noStyle" | "renderWrapperElement" | "showTooltip" | "iconStandalone"> & { ref?: PolymorphicRef<AllowedHTMLTags<C, AllowedTags>>; } & { underline?: boolean; }>;
-  md?: Partial<{ children: React.ReactNode; className?: string; visualType?: ButtonType; fullWidth?: boolean; color?: ButtonColor; size?: "default" | "small" | "extra-small"; icon?: string | IconWithoutBackgroundProps; iconLeft?: string | IconWithoutBackgroundProps; iconRight?: string | IconWithoutBackgroundProps; underline?: boolean; isHovered?: boolean; isActive?: boolean; isLoading?: boolean; noStyle?: boolean; renderWrapperElement?: unknown; showTooltip?: boolean; } & InternalLinkProps & { as?: AllowedHTMLTags<C, AllowedTags>; } & Omit<React.PropsWithoutRef<React.ComponentProps<AllowedHTMLTags<C, AllowedTags>>>, "children" | "className" | "color" | "as" | "visualType" | "fullWidth" | "size" | "icon" | "iconLeft" | "iconRight" | "underline" | "isHovered" | "isActive" | "isLoading" | "noStyle" | "renderWrapperElement" | "showTooltip" | "iconStandalone"> & { ref?: PolymorphicRef<AllowedHTMLTags<C, AllowedTags>>; } & { underline?: boolean; }>;
-  lg?: Partial<{ children: React.ReactNode; className?: string; visualType?: ButtonType; fullWidth?: boolean; color?: ButtonColor; size?: "default" | "small" | "extra-small"; icon?: string | IconWithoutBackgroundProps; iconLeft?: string | IconWithoutBackgroundProps; iconRight?: string | IconWithoutBackgroundProps; underline?: boolean; isHovered?: boolean; isActive?: boolean; isLoading?: boolean; noStyle?: boolean; renderWrapperElement?: unknown; showTooltip?: boolean; } & InternalLinkProps & { as?: AllowedHTMLTags<C, AllowedTags>; } & Omit<React.PropsWithoutRef<React.ComponentProps<AllowedHTMLTags<C, AllowedTags>>>, "children" | "className" | "color" | "as" | "visualType" | "fullWidth" | "size" | "icon" | "iconLeft" | "iconRight" | "underline" | "isHovered" | "isActive" | "isLoading" | "noStyle" | "renderWrapperElement" | "showTooltip" | "iconStandalone"> & { ref?: PolymorphicRef<AllowedHTMLTags<C, AllowedTags>>; } & { underline?: boolean; }>;
-  xl?: Partial<{ children: React.ReactNode; className?: string; visualType?: ButtonType; fullWidth?: boolean; color?: ButtonColor; size?: "default" | "small" | "extra-small"; icon?: string | IconWithoutBackgroundProps; iconLeft?: string | IconWithoutBackgroundProps; iconRight?: string | IconWithoutBackgroundProps; underline?: boolean; isHovered?: boolean; isActive?: boolean; isLoading?: boolean; noStyle?: boolean; renderWrapperElement?: unknown; showTooltip?: boolean; } & InternalLinkProps & { as?: AllowedHTMLTags<C, AllowedTags>; } & Omit<React.PropsWithoutRef<React.ComponentProps<AllowedHTMLTags<C, AllowedTags>>>, "children" | "className" | "color" | "as" | "visualType" | "fullWidth" | "size" | "icon" | "iconLeft" | "iconRight" | "underline" | "isHovered" | "isActive" | "isLoading" | "noStyle" | "renderWrapperElement" | "showTooltip" | "iconStandalone"> & { ref?: PolymorphicRef<AllowedHTMLTags<C, AllowedTags>>; } & { underline?: boolean; }>;
-  xxl?: Partial<{ children: React.ReactNode; className?: string; visualType?: ButtonType; fullWidth?: boolean; color?: ButtonColor; size?: "default" | "small" | "extra-small"; icon?: string | IconWithoutBackgroundProps; iconLeft?: string | IconWithoutBackgroundProps; iconRight?: string | IconWithoutBackgroundProps; underline?: boolean; isHovered?: boolean; isActive?: boolean; isLoading?: boolean; noStyle?: boolean; renderWrapperElement?: unknown; showTooltip?: boolean; } & InternalLinkProps & { as?: AllowedHTMLTags<C, AllowedTags>; } & Omit<React.PropsWithoutRef<React.ComponentProps<AllowedHTMLTags<C, AllowedTags>>>, "children" | "className" | "color" | "as" | "visualType" | "fullWidth" | "size" | "icon" | "iconLeft" | "iconRight" | "underline" | "isHovered" | "isActive" | "isLoading" | "noStyle" | "renderWrapperElement" | "showTooltip" | "iconStandalone"> & { ref?: PolymorphicRef<AllowedHTMLTags<C, AllowedTags>>; } & { underline?: boolean; }>;
+  sm?: Partial<ButtonContentProps<C, InternalLinkProps, AllowedTags, "link"> & { underline?: boolean; }>;
+  md?: Partial<ButtonContentProps<C, InternalLinkProps, AllowedTags, "link"> & { underline?: boolean; }>;
+  lg?: Partial<ButtonContentProps<C, InternalLinkProps, AllowedTags, "link"> & { underline?: boolean; }>;
+  xl?: Partial<ButtonContentProps<C, InternalLinkProps, AllowedTags, "link"> & { underline?: boolean; }>;
+  xxl?: Partial<ButtonContentProps<C, InternalLinkProps, AllowedTags, "link"> & { underline?: boolean; }>;
 }
 
 // Referenced types, resolved one level deep (see the story source for the rest).
-type ButtonType = 'primary' | 'secondary' | 'neutral' | 'link';
-type ButtonColor = 'default' | 'danger' | 'success' | 'inverted' | 'text';
+type ButtonColorByType = {
+    primary: 'default' | 'success' | 'danger' | 'inverted';
+    secondary: 'default' | 'inverted';
+    neutral: 'default' | 'danger' | 'inverted';
+    link: 'default' | 'inverted' | 'text';
+};
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';
 }
 type PolymorphicRef<C extends React.ElementType> = React.ComponentPropsWithRef<C>['ref'];
 type Breakpoint = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
+type ButtonContentProps<C extends React.ElementType, P extends Record<string, UnknownType>, A, D extends ButtonType = 'primary'> = PolymorphicComponentPropWithRef<AllowedHTMLTags<C, A>, ButtonVisualProps<D> & {
+    /**
+     * Button children
+     */
+    children: React.ReactNode;
+    /**
+     * Additional custom class name.
+     */
+    className?: string;
+    /**
+     * If button should take all the space it has
+     */
+    fullWidth?: boolean;
+    /**
+     * Button size. The 'extra-small' size is only intended for icon-only buttons (use with the `icon` prop).
+     */
+    size?: 'default' | 'small' | 'extra-small';
+    /**
+     * Name of the icon when button only has an icon in it.
+     */
+    icon?: string | IconWithoutBackgroundProps;
+    /**
+     * Name of the icon we want to show on the left.
+     */
+    iconLeft?: string | IconWithoutBackgroundProps;
+    /**
+     * Name of the icon we want to show on the right.
+     */
+    iconRight?: string | IconWithoutBackgroundProps;
+    /**
+     * Underline the button text
+     */
+    underline?: boolean;
+    /**
+     * If button is active and should keep its hover state.
+     */
+    isHovered?: boolean;
+    /**
+     * If button is active and should keep it's active state.
+     */
+    isActive?: boolean;
+    /**
+     * Shows a spinner and blocks activation: `onClick` is not called, forms don't submit and links
+     * don't navigate. The button stays focusable. Screen readers hear the loading label when the
+     * focused button switches into this state (needs `AccessibilityProvider`,
+     * built into `Layout`), and as the button's description when it is focused while loading.
+     * @default false
+     */
+    isLoading?: boolean;
+    /**
+     * What screen readers hear while `isLoading`. Say what is happening, e.g. "Saving".
+     * @default the `button.loading` label
+     */
+    loadingLabel?: string;
+    /**
+     * Skip applying button/link styles
+     * Useful when you just want to use Button or Link logic without the styles
+     * In this case icon, iconLeft and iconRight are ignored
+     */
+    noStyle?: boolean;
+    /**
+     * Internal use only
+     */
+    renderWrapperElement?: unknown;
+    /**
+     * Automatically show tooltip for icon-only buttons.
+     * @default true
+     */
+    showTooltip?: boolean;
+} & P>;
 type InternalLinkProps = {
     /**
      * If true, the icon will be placed in a separate column
      */
     iconStandalone?: boolean;
 };
-type AllowedHTMLTags<C extends React.ElementType, V> = C extends V ? C : never;
 type AllowedTags = 'a' | React.ComponentType<UnknownType>;
 ```
 

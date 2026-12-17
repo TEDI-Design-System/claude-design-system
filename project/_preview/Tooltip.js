@@ -93,6 +93,7 @@ var __dsPreview = (() => {
     ControlledOpen: () => ControlledOpen2,
     Default: () => Default2,
     OpenHorizontalPlacementsForVisualTest: () => OpenHorizontalPlacementsForVisualTest2,
+    OpenInsideScrollContainerForVisualTest: () => OpenInsideScrollContainerForVisualTest2,
     OpenVerticalPlacementsForVisualTest: () => OpenVerticalPlacementsForVisualTest2,
     OpenWidthsForVisualTest: () => OpenWidthsForVisualTest2,
     OpenWithClick: () => OpenWithClick2,
@@ -110,6 +111,7 @@ var __dsPreview = (() => {
     ControlledOpen: () => ControlledOpen,
     Default: () => Default,
     OpenHorizontalPlacementsForVisualTest: () => OpenHorizontalPlacementsForVisualTest,
+    OpenInsideScrollContainerForVisualTest: () => OpenInsideScrollContainerForVisualTest,
     OpenVerticalPlacementsForVisualTest: () => OpenVerticalPlacementsForVisualTest,
     OpenWidthsForVisualTest: () => OpenWidthsForVisualTest,
     OpenWithClick: () => OpenWithClick,
@@ -483,6 +485,16 @@ var __dsPreview = (() => {
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)(tooltip_default.Content, { maxWidth, children: "The polar bear (Ursus maritimus) is a large bear native to the Arctic and nearby areas." })
     ] }) }) }, maxWidth)) })
   };
+  var OpenInsideScrollContainerForVisualTest = {
+    tags: ["!dev", "!autodocs"],
+    render: () => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { style: { display: "flex", gap: 16 }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { style: { flex: 3, overflowX: "auto", border: "1px dashed" }, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { style: { display: "flex", justifyContent: "flex-end", padding: "120px 8px 8px" }, children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(tooltip_default, { defaultOpen: true, placement: "top", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)(tooltip_default.Trigger, { children: "Help" }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)(tooltip_default.Content, { children: "Tooltip content that is wider than the space to the right of its trigger" })
+      ] }) }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { style: { flex: 2, border: "1px dashed", padding: 8 }, children: "Adjacent panel" })
+    ] })
+  };
 
   // tedi-compose:compose.tsx
   init_define_import_meta_env();
@@ -543,5 +555,6 @@ var __dsPreview = (() => {
   var OpenVerticalPlacementsForVisualTest2 = compose(tooltip_stories_exports, "OpenVerticalPlacementsForVisualTest", G, B);
   var OpenHorizontalPlacementsForVisualTest2 = compose(tooltip_stories_exports, "OpenHorizontalPlacementsForVisualTest", G, B);
   var OpenWidthsForVisualTest2 = compose(tooltip_stories_exports, "OpenWidthsForVisualTest", G, B);
+  var OpenInsideScrollContainerForVisualTest2 = compose(tooltip_stories_exports, "OpenInsideScrollContainerForVisualTest", G, B);
   return __toCommonJS(Tooltip_preview_exports);
 })();

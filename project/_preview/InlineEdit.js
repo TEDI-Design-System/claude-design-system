@@ -273,6 +273,20 @@ var __dsPreview = (() => {
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, use_scroll_fade_exports);
 
+  // tedi:src/tedi/helpers/hooks/use-scroll-spy.ts
+  var use_scroll_spy_exports = {};
+  __export(use_scroll_spy_exports, {
+    default: () => use_scroll_spy_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(use_scroll_spy_exports, __toESM(require_tedi_namespace()));
+  var ns11 = window.Tedi;
+  var use_scroll_spy_default = ns11["useScrollSpy"] ?? ns11;
+
+  // src/tedi/helpers/index.ts
+  __reExport(helpers_exports, use_scroll_spy_exports);
+
   // tedi:src/tedi/helpers/polymorphic/types.ts
   var types_exports = {};
   __export(types_exports, {
@@ -281,8 +295,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(types_exports, __toESM(require_tedi_namespace()));
-  var ns11 = window.Tedi;
-  var types_default = ns11["types.ts"] ?? ns11;
+  var ns12 = window.Tedi;
+  var types_default = ns12["types.ts"] ?? ns12;
 
   // src/tedi/helpers/index.ts
   __reExport(helpers_exports, types_exports);
@@ -295,8 +309,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(text_exports, __toESM(require_tedi_namespace()));
-  var ns12 = window.Tedi;
-  var text_default = ns12["Text"] ?? ns12;
+  var ns13 = window.Tedi;
+  var text_default = ns13["Text"] ?? ns13;
 
   // tedi:src/tedi/components/content/label/label.tsx
   var label_exports = {};
@@ -306,8 +320,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(label_exports, __toESM(require_tedi_namespace()));
-  var ns13 = window.Tedi;
-  var label_default = ns13["Label"] ?? ns13;
+  var ns14 = window.Tedi;
+  var label_default = ns14["Label"] ?? ns14;
 
   // src/tedi/components/layout/grid/index.ts
   var grid_exports = {};
@@ -322,8 +336,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(row_exports, __toESM(require_tedi_namespace()));
-  var ns14 = window.Tedi;
-  var row_default = ns14["Row"] ?? ns14;
+  var ns15 = window.Tedi;
+  var row_default = ns15["Row"] ?? ns15;
 
   // src/tedi/components/layout/grid/index.ts
   __reExport(grid_exports, row_exports);
@@ -336,8 +350,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(col_exports, __toESM(require_tedi_namespace()));
-  var ns15 = window.Tedi;
-  var col_default = ns15["Col"] ?? ns15;
+  var ns16 = window.Tedi;
+  var col_default = ns16["Col"] ?? ns16;
 
   // src/tedi/components/layout/grid/index.ts
   __reExport(grid_exports, col_exports);
@@ -350,8 +364,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(vertical_spacing_exports, __toESM(require_tedi_namespace()));
-  var ns16 = window.Tedi;
-  var vertical_spacing_default = ns16["VerticalSpacing"] ?? ns16;
+  var ns17 = window.Tedi;
+  var vertical_spacing_default = ns17["VerticalSpacing"] ?? ns17;
 
   // tedi:src/tedi/components/tags/status-badge/status-badge.tsx
   var status_badge_exports = {};
@@ -361,8 +375,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(status_badge_exports, __toESM(require_tedi_namespace()));
-  var ns17 = window.Tedi;
-  var status_badge_default = ns17["StatusBadge"] ?? ns17;
+  var ns18 = window.Tedi;
+  var status_badge_default = ns18["StatusBadge"] ?? ns18;
 
   // tedi:src/tedi/components/tags/tag/tag.tsx
   var tag_exports = {};
@@ -372,8 +386,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(tag_exports, __toESM(require_tedi_namespace()));
-  var ns18 = window.Tedi;
-  var tag_default = ns18["Tag"] ?? ns18;
+  var ns19 = window.Tedi;
+  var tag_default = ns19["Tag"] ?? ns19;
 
   // tedi:src/tedi/components/form/checkbox/index.ts
   var checkbox_exports = {};
@@ -383,8 +397,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(checkbox_exports, __toESM(require_tedi_namespace()));
-  var ns19 = window.Tedi;
-  var checkbox_default = ns19["Checkbox"] ?? ns19;
+  var ns20 = window.Tedi;
+  var checkbox_default = ns20["Checkbox"] ?? ns20;
 
   // tedi:src/tedi/components/form/date-field/date-field.tsx
   var date_field_exports = {};
@@ -394,8 +408,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(date_field_exports, __toESM(require_tedi_namespace()));
-  var ns20 = window.Tedi;
-  var date_field_default = ns20["DateField"] ?? ns20;
+  var ns21 = window.Tedi;
+  var date_field_default = ns21["DateField"] ?? ns21;
 
   // tedi:src/tedi/components/form/number-field/number-field.tsx
   var number_field_exports = {};
@@ -405,8 +419,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(number_field_exports, __toESM(require_tedi_namespace()));
-  var ns21 = window.Tedi;
-  var number_field_default = ns21["NumberField"] ?? ns21;
+  var ns22 = window.Tedi;
+  var number_field_default = ns22["NumberField"] ?? ns22;
 
   // tedi:src/tedi/components/form/radio/index.ts
   var radio_exports = {};
@@ -416,8 +430,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(radio_exports, __toESM(require_tedi_namespace()));
-  var ns22 = window.Tedi;
-  var radio_default = ns22["Radio"] ?? ns22;
+  var ns23 = window.Tedi;
+  var radio_default = ns23["Radio"] ?? ns23;
 
   // tedi:src/tedi/components/form/select/select.tsx
   var select_exports = {};
@@ -427,8 +441,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(select_exports, __toESM(require_tedi_namespace()));
-  var ns23 = window.Tedi;
-  var select_default = ns23["Select"] ?? ns23;
+  var ns24 = window.Tedi;
+  var select_default = ns24["Select"] ?? ns24;
 
   // tedi:src/tedi/components/form/textarea/textarea.tsx
   var textarea_exports = {};
@@ -438,8 +452,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(textarea_exports, __toESM(require_tedi_namespace()));
-  var ns24 = window.Tedi;
-  var textarea_default = ns24["Textarea"] ?? ns24;
+  var ns25 = window.Tedi;
+  var textarea_default = ns25["Textarea"] ?? ns25;
 
   // tedi:src/tedi/components/form/textfield/textfield.tsx
   var textfield_exports = {};
@@ -449,8 +463,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(textfield_exports, __toESM(require_tedi_namespace()));
-  var ns25 = window.Tedi;
-  var textfield_default = ns25["TextField"] ?? ns25;
+  var ns26 = window.Tedi;
+  var textfield_default = ns26["TextField"] ?? ns26;
 
   // tedi:src/tedi/components/form/inline-edit/inline-edit.tsx
   var inline_edit_exports = {};
@@ -460,8 +474,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(inline_edit_exports, __toESM(require_tedi_namespace()));
-  var ns26 = window.Tedi;
-  var inline_edit_default = ns26["InlineEdit"] ?? ns26;
+  var ns27 = window.Tedi;
+  var inline_edit_default = ns27["InlineEdit"] ?? ns27;
 
   // src/tedi/components/form/inline-edit/inline-edit.stories.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);

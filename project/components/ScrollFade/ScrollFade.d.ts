@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * ScrollFade from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/misc/scroll-fade/scroll-fade.stories.tsx).
+ * ScrollFade from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/misc/scroll-fade/scroll-fade.stories.tsx).
  */
 export interface ScrollFadeProps {
   /** ScrollFade content */

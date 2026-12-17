@@ -481,10 +481,7 @@ var __dsPreview = (() => {
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { md: 4, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(link_exports.Link, { iconRight: "north_east", iconStandalone: true, children: args.children }) })
     ] })
   };
-  var withIdPrefix = (story, idPrefix) => ({
-    ...story,
-    args: { ...story.args, idPrefix }
-  });
+  var withIdPrefix = (story, idPrefix) => ({ ...story, args: { ...story.args, idPrefix } });
   var visualTestVariants = [
     { label: "Default underlined", story: withIdPrefix(DefaultUnderlined, "vt-underlined") },
     { label: "Default no underline", story: withIdPrefix(DefaultNoUnderline, "vt-no-underline") },
@@ -520,7 +517,7 @@ var __dsPreview = (() => {
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(VisualTestStory, { story: Colors })
       ] }),
       visualTestVariants.map(
-        ({ label, inverted, story }) => inverted ? /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { background: "brand-primary", borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
+        ({ label, inverted, story }) => inverted ? /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { backgroundColor: "brand-primary", borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", color: "white", children: label }),
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(VisualTestStory, { story })
         ] }) }) }, label) : /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [

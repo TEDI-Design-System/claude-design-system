@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, No Truncate.
 import * as React from 'react';
 
 /**
- * Truncate from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/truncate/truncate.stories.tsx).
+ * Truncate from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/content/truncate/truncate.stories.tsx).
  */
 export interface TruncateProps {
   /** Text that will be truncated */
@@ -18,7 +18,7 @@ export interface TruncateProps {
   /** Whether the truncated text should be expandable */
   expandable?: boolean;
   /** Override default button properties */
-  button?: Partial<Omit<ButtonProps, 'onClick'> & { onClick: (e: React.MouseEvent<HTMLButtonElement>, isTruncated: boolean) => void; }>;
+  button?: Partial<Omit<ButtonProps, 'onClick' | 'visualType' | 'color'>> & ButtonVisualProps<'link'> & { onClick?: (e: React.MouseEvent<HTMLButtonElement>, isTruncated: boolean) => void; };
   /** Additional class name */
   className?: string;
   /** Maximum number of characters to display */
@@ -34,6 +34,29 @@ export interface TruncateProps {
 
 // Referenced types, resolved one level deep (see the story source for the rest).
 type ButtonProps<C extends React.ElementType = 'button'> = BreakpointSupport<ButtonContentProps<C, IInternalButtonProps, AllowedTags>>;
+type ButtonVisualProps<D extends ButtonType = 'primary'> = {
+    [T in ButtonType]: (T extends D ? {
+        /**
+         * Button visual type. Defaults to `primary` on Button and `link` on Link.
+         */
+        visualType?: T;
+    } : {
+        /**
+         * Button visual type. Defaults to `primary` on Button and `link` on Link.
+         */
+        visualType: T;
+    }) & {
+        /**
+         * Color scheme of the button. Allowed colors depend on `visualType`:
+         * primary: default, success, danger, inverted;
+         * secondary: default, inverted;
+         * neutral: default, danger, inverted;
+         * link: default, inverted, text.
+         * @default default
+         */
+        color?: ButtonColorByType[T];
+    };
+}[ButtonType];
 type Breakpoint = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
 type TruncateBreakpointProps = {
     /**

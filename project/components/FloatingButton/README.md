@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Primary Horizontal, Primary Vertical, Se
 import * as React from 'react';
 
 /**
- * FloatingButton from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/buttons/floating-button/floating-button.stories.tsx).
+ * FloatingButton from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/buttons/floating-button/floating-button.stories.tsx).
  */
 export interface FloatingButtonProps {
   /** Button axis */
@@ -50,6 +50,8 @@ export interface FloatingButtonProps {
   isHovered?: boolean;
   /** If button is active and should keep it's active state. */
   isActive?: boolean;
+  /** What screen readers hear while `isLoading`. Say what is happening, e.g. "Saving". */
+  loadingLabel?: string;
   /** Automatically show tooltip for icon-only buttons. */
   showTooltip?: boolean;
   /** Button type */
@@ -76,9 +78,13 @@ type FloatingButtonOffset = {
 };
 type Breakpoint = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
 interface IconWithoutBackgroundProps extends IconSharedProps {
+    backgroundColor?: undefined;
+    /**
+     * @deprecated Use `backgroundColor` instead.
+     */
     background?: undefined;
     /**
-     * Type of display
+     * Display mode of the icon. `inline` sizes it to the surrounding text.
      * @default block
      */
     display?: 'block' | 'inline';

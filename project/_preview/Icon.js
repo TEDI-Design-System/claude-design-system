@@ -344,12 +344,12 @@ var __dsPreview = (() => {
             item.size === 24 && /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("small", { className: "example-text--secondary", children: "default" })
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { className: "flex", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { ...{ size: item.size, background: item.background, name: item.name, color: item.color } }),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { ...{ size: item.size, backgroundColor: item.backgroundColor, name: item.name, color: item.color } }),
             "\xA0",
             /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
               icon_exports.Icon,
               {
-                ...{ size: item.size, background: item.background, name: item.name, color: item.color },
+                ...{ size: item.size, backgroundColor: item.backgroundColor, name: item.name, color: item.color },
                 filled: true
               }
             )
@@ -362,16 +362,16 @@ var __dsPreview = (() => {
   var TemplateColumnWithBackgroundCircleVarians = () => {
     return /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { alignItems: "center", children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { alignItems: "center", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Vaccines", background: "brand-primary", color: "white" }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Info", background: "brand-primary", color: "white", size: 16 }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Vaccines", background: "brand-secondary", color: "brand" }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Info", background: "brand-secondary", color: "brand", size: 16 }) })
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Vaccines", backgroundColor: "brand-primary", color: "white" }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Info", backgroundColor: "brand-primary", color: "white", size: 16 }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Vaccines", backgroundColor: "brand-secondary", color: "brand" }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Info", backgroundColor: "brand-secondary", color: "brand", size: 16 }) })
       ] }) }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { alignItems: "center", className: "bg bg-primary", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Vaccines", background: "primary", color: "brand" }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Info", background: "primary", color: "brand", size: 16 }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Vaccines", background: "secondary", color: "white" }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Info", background: "secondary", color: "white", size: 16 }) })
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Vaccines", backgroundColor: "primary", color: "brand" }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Info", backgroundColor: "primary", color: "brand", size: 16 }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Vaccines", backgroundColor: "secondary", color: "white" }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { name: "Info", backgroundColor: "secondary", color: "white", size: 16 }) })
       ] }) })
     ] });
   };
@@ -401,14 +401,14 @@ var __dsPreview = (() => {
           name: "info",
           property: "size",
           color: "brand",
-          background: "brand-secondary",
+          backgroundColor: "brand-secondary",
           size: 16
         },
         {
           name: "vaccines",
           property: "size",
           color: "brand",
-          background: "brand-secondary",
+          backgroundColor: "brand-secondary",
           size: 24
         }
       ]

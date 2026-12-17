@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * CollapseButton from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/buttons/collapse-button/collapse-button.stories.tsx).
+ * CollapseButton from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/buttons/collapse-button/collapse-button.stories.tsx).
  */
 export interface CollapseButtonProps {
   /** Current open state. Bind alongside `onOpenChange` to keep in sync. */
@@ -16,6 +16,8 @@ export interface CollapseButtonProps {
   hideText?: boolean;
   /** Chevron style. Only takes effect with `hideText` (icon-only mode). */
   arrowType?: CollapseButtonArrowType;
+  /** Direction the chevron points when collapsed; reverses when expanded. */
+  expandDirection?: 'down' | 'up';
   /** Visual size. */
   size?: CollapseButtonSize;
   /** Light text and icon for placement on a dark / brand background. Ignored when `arrowType` is `secondary` (no inverted form in the design). */

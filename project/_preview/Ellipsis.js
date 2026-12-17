@@ -157,16 +157,16 @@ var __dsPreview = (() => {
   var ns2 = window.Tedi;
   var vertical_spacing_default = ns2["VerticalSpacing"] ?? ns2;
 
-  // tedi:src/tedi/components/overlays/popover/popover.tsx
-  var popover_exports = {};
-  __export(popover_exports, {
-    default: () => popover_default
+  // tedi:src/tedi/components/overlays/tooltip/tooltip.tsx
+  var tooltip_exports = {};
+  __export(tooltip_exports, {
+    default: () => tooltip_default
   });
   init_define_import_meta_env();
   init_define_process_env();
-  __reExport(popover_exports, __toESM(require_tedi_namespace()));
+  __reExport(tooltip_exports, __toESM(require_tedi_namespace()));
   var ns3 = window.Tedi;
-  var popover_default = ns3["Popover"] ?? ns3;
+  var tooltip_default = ns3["Tooltip"] ?? ns3;
 
   // tedi:src/tedi/components/misc/ellipsis/ellipsis.tsx
   var ellipsis_exports = {};
@@ -226,14 +226,14 @@ var __dsPreview = (() => {
     args: {
       lineClamp: 1,
       popover: false,
-      children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(popover_default, { openWith: "hover", focusManager: { modal: false }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(popover_default.Trigger, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("span", { role: "button", children: [
+      children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(tooltip_default, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(tooltip_default.Trigger, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("span", { children: [
           "Any inline ",
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("b", { children: "content (even bold)" }),
           ", that is too long for the wrapper",
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { className: "text-small", children: " and dont fit in x number of rows" })
         ] }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(popover_default.Content, { children: "Custom popover content, shown also when text doesn't Ellipse" })
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(tooltip_default.Content, { children: "Custom tooltip content, shown also when text doesn't Ellipse" })
       ] })
     }
   };
@@ -254,7 +254,7 @@ var __dsPreview = (() => {
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(VisualTestStory, { story: ResponsiveExample, component: ellipsis_default })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", children: "Responsive with custom popover" }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", children: "Responsive with custom tooltip" }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(VisualTestStory, { story: ResponsiveWithCustomPopover, component: ellipsis_default })
       ] })
     ] })

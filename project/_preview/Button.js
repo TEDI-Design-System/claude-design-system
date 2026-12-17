@@ -94,6 +94,7 @@ var __dsPreview = (() => {
     Default: () => Default2,
     ExtraSmallIconOnly: () => ExtraSmallIconOnly2,
     FullWidth: () => FullWidth2,
+    Loading: () => Loading2,
     LongTextButtonThatWrapsIntoMultipleLines: () => LongTextButtonThatWrapsIntoMultipleLines2,
     Neutral: () => Neutral2,
     NeutralInverted: () => NeutralInverted2,
@@ -118,6 +119,7 @@ var __dsPreview = (() => {
     Default: () => Default,
     ExtraSmallIconOnly: () => ExtraSmallIconOnly,
     FullWidth: () => FullWidth,
+    Loading: () => Loading,
     LongTextButtonThatWrapsIntoMultipleLines: () => LongTextButtonThatWrapsIntoMultipleLines,
     Neutral: () => Neutral,
     NeutralInverted: () => NeutralInverted,
@@ -134,6 +136,7 @@ var __dsPreview = (() => {
   });
   init_define_import_meta_env();
   init_define_process_env();
+  var import_react2 = __toESM(require_react(), 1);
 
   // .storybook/visual-test-story.tsx
   init_define_import_meta_env();
@@ -273,7 +276,7 @@ var __dsPreview = (() => {
     }
   };
   var button_stories_default = meta;
-  var buttonStateArray = ["Default", "Hover", "Active", "Loading", "Disabled"];
+  var buttonStateArray = ["Default", "Hover", "Active", "Focus", "Disabled"];
   var Template = (args) => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { ...args });
   var Default = {
     render: Template,
@@ -292,112 +295,61 @@ var __dsPreview = (() => {
   var TemplateColumn = (args) => {
     const { array, titleColor, idPrefix, ...buttonProps } = args;
     const getId = (value, index) => idPrefix ? `${idPrefix}-${value}-${index}` : value;
-    return /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(import_jsx_runtime2.Fragment, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { md: 1 }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: titleColor, modifiers: "bold", children: "Default" }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { className: "text-bold", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: titleColor, modifiers: "bold", children: "Small" }) })
-      ] }),
-      array.map((value, key) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { md: 1, className: "flex align-items-center", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: titleColor, modifiers: "bold", children: value }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { className: "flex align-items-center gap-3", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
-            button_exports.Button,
-            {
-              id: getId(value, 1),
-              ...buttonProps,
-              disabled: value === "Disabled",
-              isLoading: value === "Loading",
-              children: "Create"
-            }
-          ),
-          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
-            button_exports.Button,
-            {
-              id: getId(value, 2),
-              ...buttonProps,
-              iconRight: "arrow_right_alt",
-              disabled: value === "Disabled",
-              isLoading: value === "Loading",
-              children: "Continue"
-            }
-          ),
-          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
-            button_exports.Button,
-            {
-              id: getId(value, 3),
-              ...buttonProps,
-              iconLeft: "edit",
-              disabled: value === "Disabled",
-              isLoading: value === "Loading",
-              children: "Edit"
-            }
-          ),
-          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
-            button_exports.Button,
-            {
-              id: getId(value, 4),
-              ...buttonProps,
-              icon: "arrow_right_alt",
-              disabled: value === "Disabled",
-              isLoading: value === "Loading",
-              showTooltip: true,
-              children: "Icon Only"
-            }
-          )
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { className: "flex align-items-center gap-3", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
-            button_exports.Button,
-            {
-              id: getId(value, 5),
-              size: "small",
-              ...buttonProps,
-              disabled: value === "Disabled",
-              isLoading: value === "Loading",
-              children: "Create"
-            }
-          ),
-          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
-            button_exports.Button,
-            {
-              id: getId(value, 6),
-              size: "small",
-              ...buttonProps,
-              iconRight: "arrow_right_alt",
-              disabled: value === "Disabled",
-              isLoading: value === "Loading",
-              children: "Continue"
-            }
-          ),
-          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
-            button_exports.Button,
-            {
-              id: getId(value, 7),
-              size: "small",
-              ...buttonProps,
-              iconLeft: "edit",
-              disabled: value === "Disabled",
-              isLoading: value === "Loading",
-              children: "Edit"
-            }
-          ),
-          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
-            button_exports.Button,
-            {
-              id: getId(value, 8),
-              size: "small",
-              ...buttonProps,
-              icon: "arrow_right_alt",
-              disabled: value === "Disabled",
-              isLoading: value === "Loading",
-              showTooltip: true,
-              children: "Icon Only"
-            }
-          )
-        ] })
-      ] }, key))
-    ] }) });
+    return /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(vertical_spacing_exports.VerticalSpacing, { size: 2, children: ["default", "small"].map((size) => (
+      // Wrapped: a nested VerticalSpacing redefines the variable its own margin reads.
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: titleColor, modifiers: "bold", children: size === "default" ? "Default" : "Small" }),
+        array.map((value) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { md: 2, className: "flex align-items-center", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: titleColor, children: value }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { className: "flex flex-wrap align-items-center gap-3", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
+              button_exports.Button,
+              {
+                id: getId(value, size === "small" ? 5 : 1),
+                size,
+                ...buttonProps,
+                disabled: value === "Disabled",
+                children: "Create"
+              }
+            ),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
+              button_exports.Button,
+              {
+                id: getId(value, size === "small" ? 6 : 2),
+                size,
+                ...buttonProps,
+                iconRight: "arrow_right_alt",
+                disabled: value === "Disabled",
+                children: "Continue"
+              }
+            ),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
+              button_exports.Button,
+              {
+                id: getId(value, size === "small" ? 7 : 3),
+                size,
+                ...buttonProps,
+                iconLeft: "edit",
+                disabled: value === "Disabled",
+                children: "Edit"
+              }
+            ),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
+              button_exports.Button,
+              {
+                id: getId(value, size === "small" ? 8 : 4),
+                size,
+                ...buttonProps,
+                icon: "arrow_right_alt",
+                disabled: value === "Disabled",
+                showTooltip: true,
+                children: "Icon Only"
+              }
+            )
+          ] })
+        ] }, value))
+      ] }) }, size)
+    )) });
   };
   var Primary = {
     render: TemplateColumn,
@@ -409,7 +361,7 @@ var __dsPreview = (() => {
       pseudo: {
         hover: "#Hover",
         active: "#Active",
-        focus: "#Focus"
+        focusVisible: "#Focus"
       }
     }
   };
@@ -425,7 +377,7 @@ var __dsPreview = (() => {
       pseudo: {
         hover: "#Hover",
         active: "#Active",
-        focus: "#Focus"
+        focusVisible: "#Focus"
       }
     },
     globals: { backgrounds: { value: "brand" } }
@@ -440,7 +392,7 @@ var __dsPreview = (() => {
       pseudo: {
         hover: "#Hover",
         active: "#Active",
-        focus: "#Focus"
+        focusVisible: "#Focus"
       }
     }
   };
@@ -456,7 +408,7 @@ var __dsPreview = (() => {
       pseudo: {
         hover: "#Hover",
         active: "#Active",
-        focus: "#Focus"
+        focusVisible: "#Focus"
       }
     },
     globals: { backgrounds: { value: "brand" } }
@@ -471,7 +423,7 @@ var __dsPreview = (() => {
       pseudo: {
         hover: "#Hover",
         active: "#Active",
-        focus: "#Focus"
+        focusVisible: "#Focus"
       }
     }
   };
@@ -487,7 +439,7 @@ var __dsPreview = (() => {
       pseudo: {
         hover: "#Hover",
         active: "#Active",
-        focus: "#Focus"
+        focusVisible: "#Focus"
       }
     },
     globals: { backgrounds: { value: "brand" } }
@@ -502,7 +454,7 @@ var __dsPreview = (() => {
       pseudo: {
         hover: "#Hover",
         active: "#Active",
-        focus: "#Focus"
+        focusVisible: "#Focus"
       }
     }
   };
@@ -516,7 +468,7 @@ var __dsPreview = (() => {
       pseudo: {
         hover: "#Hover",
         active: "#Active",
-        focus: "#Focus"
+        focusVisible: "#Focus"
       }
     }
   };
@@ -531,7 +483,33 @@ var __dsPreview = (() => {
       pseudo: {
         hover: "#Hover",
         active: "#Active",
-        focus: "#Focus"
+        focusVisible: "#Focus"
+      }
+    }
+  };
+  var LoadingOnClick = () => {
+    const [isLoading, setIsLoading] = (0, import_react2.useState)(false);
+    const save = () => {
+      setIsLoading(true);
+      setTimeout(() => setIsLoading(false), 3e3);
+    };
+    return /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { isLoading, loadingLabel: "Salvestamine", onClick: save, children: "Salvesta" });
+  };
+  var Loading = {
+    render: (args, context) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 4, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("div", { children: TemplateColumn(args, context) }),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { md: 2, className: "flex align-items-center", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", children: "On click" }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(LoadingOnClick, {}) })
+      ] })
+    ] }),
+    args: {
+      array: ["Default", "Focus"],
+      isLoading: true
+    },
+    parameters: {
+      pseudo: {
+        focusVisible: "#Focus"
       }
     }
   };
@@ -600,14 +578,34 @@ var __dsPreview = (() => {
   };
   var visualTestVariants = [
     { label: "Primary", idPrefix: "vt-primary", story: Primary },
-    { label: "Primary inverted", idPrefix: "vt-primary-inverted", inverted: true, story: PrimaryInverted },
+    {
+      label: "Primary inverted",
+      idPrefix: "vt-primary-inverted",
+      inverted: true,
+      story: PrimaryInverted
+    },
     { label: "Secondary", idPrefix: "vt-secondary", story: Secondary },
-    { label: "Secondary inverted", idPrefix: "vt-secondary-inverted", inverted: true, story: SecondaryInverted },
+    {
+      label: "Secondary inverted",
+      idPrefix: "vt-secondary-inverted",
+      inverted: true,
+      story: SecondaryInverted
+    },
     { label: "Neutral", idPrefix: "vt-neutral", story: Neutral },
-    { label: "Neutral inverted", idPrefix: "vt-neutral-inverted", inverted: true, story: NeutralInverted },
+    {
+      label: "Neutral inverted",
+      idPrefix: "vt-neutral-inverted",
+      inverted: true,
+      story: NeutralInverted
+    },
     { label: "Success", idPrefix: "vt-success", story: Success },
     { label: "Danger", idPrefix: "vt-danger", story: Danger },
-    { label: "Danger neutral", idPrefix: "vt-danger-neutral", story: DangerNeutral }
+    {
+      label: "Danger neutral",
+      idPrefix: "vt-danger-neutral",
+      story: DangerNeutral
+    },
+    { label: "Loading", idPrefix: "vt-loading", story: Loading }
   ];
   var VisualTest = {
     tags: ["!dev", "!autodocs"],
@@ -615,7 +613,8 @@ var __dsPreview = (() => {
       chromatic: { disableSnapshot: false, viewports: VISUAL_TEST_VIEWPORTS },
       pseudo: {
         hover: '[id^="vt-"][id*="-Hover-"]',
-        active: '[id^="vt-"][id*="-Active-"]'
+        active: '[id^="vt-"][id*="-Active-"]',
+        focusVisible: '[id^="vt-"][id*="-Focus-"]'
       }
     },
     render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 2, children: [
@@ -624,7 +623,7 @@ var __dsPreview = (() => {
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(VisualTestStory, { story: Default })
       ] }),
       visualTestVariants.map(
-        ({ label, idPrefix, inverted, story }) => inverted ? /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { background: "brand-primary", borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
+        ({ label, idPrefix, inverted, story }) => inverted ? /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { backgroundColor: "brand-primary", borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", color: "white", children: label }),
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(VisualTestStory, { story: { ...story, args: { ...story.args, idPrefix } } })
         ] }) }) }, idPrefix) : /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
@@ -718,6 +717,7 @@ var __dsPreview = (() => {
   var Success2 = compose(button_stories_exports, "Success", G, B);
   var Danger2 = compose(button_stories_exports, "Danger", G, B);
   var DangerNeutral2 = compose(button_stories_exports, "DangerNeutral", G, B);
+  var Loading2 = compose(button_stories_exports, "Loading", G, B);
   var ExtraSmallIconOnly2 = compose(button_stories_exports, "ExtraSmallIconOnly", G, B);
   var NoStyleTemplate2 = compose(button_stories_exports, "NoStyleTemplate", G, B);
   var FullWidth2 = compose(button_stories_exports, "FullWidth", G, B);

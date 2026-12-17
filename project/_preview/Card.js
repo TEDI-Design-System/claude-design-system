@@ -329,7 +329,7 @@ var __dsPreview = (() => {
       const lorem = /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab ad expedita iste itaque laborum magnam non nulla tempora ullam! A consequuntur dicta et incidunt nisi pariatur sapiente, temporibus unde voluptatem?" });
       const card = (title, content) => {
         return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(card_exports.Card, { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.CardHeader, { background: "brand-primary", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(heading_exports.Heading, { element: "h2", children: title }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.CardHeader, { backgroundColor: "brand-primary", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(heading_exports.Heading, { element: "h2", children: title }) }),
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.CardContent, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(stretch_content_default, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(grid_exports.Row, { direction: "column", gap: 4, children: [
             /* @__PURE__ */ (0, import_jsx_runtime.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(vertical_spacing_exports.VerticalSpacing, { children: content }) }),
             /* @__PURE__ */ (0, import_jsx_runtime.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(button_exports.Button, { children: "Click me" }) })
@@ -401,19 +401,19 @@ var __dsPreview = (() => {
   // src/tedi/components/content/card/card-stories-templates.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);
   var HeaderTypesTemplate = (_args) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { children: [
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Header, { background: "primary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }) }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { background: "primary", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Header, { backgroundColor: "primary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }) }) }),
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { backgroundColor: "primary", children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "Kirjeldus" })
     ] }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { background: "primary", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { backgroundColor: "primary", children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { children: "Loo" }) })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "Kirjeldus" }) }) })
     ] }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { background: "primary", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { backgroundColor: "primary", children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { width: "auto", style: { display: "flex", gap: 10 }, children: [
@@ -423,42 +423,42 @@ var __dsPreview = (() => {
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "Kirjeldus" }) }) })
     ] }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { background: "primary", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { backgroundColor: "primary", children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(link_exports.Link, { id: "card-link", iconRight: { name: "arrow_right_alt" }, href: "#", children: "Vaata tulemust" }) })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "Kirjeldus" }) }) })
     ] }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { background: "primary", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { backgroundColor: "primary", children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(status_badge_exports.StatusBadge, { color: "brand", children: "Kinnitatud" }) })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "Kirjeldus" }) }) })
     ] }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { background: "secondary", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { backgroundColor: "secondary", children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { children: "Loo" }) })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "Kirjeldus" }) }) })
     ] }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { background: "tertiary", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { backgroundColor: "tertiary", children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { children: "Loo" }) })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "Kirjeldus" }) }) })
     ] }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { background: "brand-primary", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { backgroundColor: "brand-primary", children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { visualType: "secondary", children: "Loo" }) })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { children: "Kirjeldus" }) }) })
     ] }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { background: "brand-secondary", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card.Header, { backgroundColor: "brand-secondary", children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", children: "Pealkiri" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { visualType: "secondary", children: "Loo" }) })
@@ -512,8 +512,8 @@ var __dsPreview = (() => {
     ] }) }) }) }) }) })
   ] });
   var CardInfoTemplate = (_args) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { children: [
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { background: "brand-tertiary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { width: "auto", className: "flex align-items-center gap-3", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { background: "primary", name: "assignment_late" }),
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { backgroundColor: "brand-tertiary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { width: "auto", className: "flex align-items-center gap-3", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { backgroundColor: "primary", name: "assignment_late" }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0, children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", children: "Pealkiri" }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "Kirjeldus" })
@@ -522,13 +522,13 @@ var __dsPreview = (() => {
     /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
       card_exports.Card.Content,
       {
-        background: "brand-tertiary",
+        backgroundColor: "brand-tertiary",
         backgroundImage: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNzUiIGhlaWdodD0iODgiIHZpZXdCb3g9IjAgMCA3NSA4OCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggb3BhY2l0eT0iMC43NSIgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik01OC41Njc0IDE5LjAzNjFDNjAuMjMzOCAyMC42MTAzIDYxLjU3NzYgMjIuNSA2Mi41ODk1IDI0LjcwODhDNjQuNDM2MiAyOC43NDMxIDY0LjgzNjkgMzIuOTUzMyA2My42NDM1IDM3LjI1MzdDNjMuMzk1NyAzOC4xNDgxIDYzLjAzNTEgMzkuMDEyOSA2Mi42NzQ1IDM5Ljg3NzdDNjIuNTE1NSA0MC4yNjEgNjIuMzU1MSA0MC42NDM1IDYyLjIwNjQgNDEuMDI3NEM2Mi4wNTI4IDQxLjQyMjcgNjEuODI3IDQxLjQ0NzIgNjEuNDYwNiA0MS4yNDA5QzYwLjA1MjUgNDAuNDQyMiA1OC42NDA2IDM5LjY1MDIgNTcuMjI3MyAzOC44NTc0QzU1LjMyMTQgMzcuNzg3MyA1My40MTQ4IDM2LjcxODUgNTEuNTE2IDM1LjYzMjlDNDguOTg2NyAzNC4xODg2IDQ3LjY5MDQgMzAuNzc4MiA0OC41ODcxIDI3Ljk4OTdDNDguNzY0NyAyNy40MzU3IDQ5LjAwNDYgMjYuODkwOSA0OS4yODc4IDI2LjM4MThDNTAuNDgwNiAyNC4yMzU4IDUxLjY4MzQgMjIuMDkzOSA1Mi44ODc2IDE5Ljk1MjdDNTMuMzc4NCAxOS4wODEyIDUzLjg2ODUgMTguMjA3NSA1NC4zNTc5IDE3LjMzNTNDNTQuMzY5NSAxNy4zMTUyIDU0LjM4MSAxNy4yOTUyIDU0LjM5MTIgMTcuMjc0NEM1NC4zNzc4IDE3LjI1NzcgNTQuMzY2NCAxNy4yNDA1IDU0LjM1MjkgMTcuMjIzOEM1MS4wOTY3IDIxLjk3MDQgNDYuNjQ2MSAyNC43OTk2IDQwLjkwODIgMjUuNTc5NUMzNi41OTY5IDI2LjE2NTIgMzIuMTQ4MiAyNC45NTI3IDI5Ljc1NjUgMjMuMzY1NEMyOS44MzUzIDIzLjIyNTkgMjkuOTA5NiAyMy4wODE5IDI5Ljk4NDQgMjIuOTRDMzAuMTQ1MiAyMi42MzA3IDMwLjMwNiAyMi4zMjE0IDMwLjUwODUgMjIuMDQxNUMzNC4yMDAxIDE2Ljk0MTMgMzkuMTc5NSAxNC4yMDAzIDQ1LjQ3MzQgMTMuOTg1MkM0OC4zMDM5IDEzLjg4OCA1MS4wMTY3IDE0LjQ3NTUgNTMuNTkxMiAxNS42ODQ0QzUzLjA0MzQgMTMuNzIyMSA1My44NDkzIDExLjU1OTIgNTUuNjg0NSAxMC40NjkyQzU3Ljg3ODMgOS4xNjQ1NiA2MC43MTQ4IDkuODg1ODEgNjIuMDE3NCAxMi4wODFDNjMuMzIwNyAxNC4yNzQ4IDYyLjU5ODQgMTcuMTEyMyA2MC40MDMyIDE4LjQxNjJDNTkuODIxNCAxOC43NjE4IDU5LjE5NTYgMTguOTY0NiA1OC41NjUzIDE5LjAzNjZMNTguNTY3NCAxOS4wMzYxWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggb3BhY2l0eT0iMC43NSIgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yMS4yMjQ3IDU2Ljk0OThDMjAuMzc4NiA1NC4xMTY3IDIwLjA5NjMgNTEuMTM5MiAyMC4zOTA1IDQ4LjAxOTJDMjAuOTI5NCA0Mi4zMjE4IDIzLjE5NyAzNy4zNjA1IDI3LjMwMzYgMzMuMzI2NUMyOC4xNTcxIDMyLjQ4NzMgMjkuMTE3NyAzMS43NTM4IDMwLjA3ODIgMzEuMDIwM0MzMC41MDMgMzAuNjk0NyAzMC45Mjg4IDMwLjM3MDkgMzEuMzQyNiAzMC4wMzhDMzEuNzY5IDI5LjY5NTQgMzIuMDM3IDI5LjgxMzYgMzIuMzEzNCAzMC4yODA0QzMzLjM3MTEgMzIuMDgwNyAzNC40Mzc1IDMzLjg3NiAzNS41MDQ4IDM1LjY3M0MzNi45NDM2IDM4LjA5NzUgMzguMzg0MiA0MC41MjEgMzkuODA1IDQyLjk1ODJDNDEuNjk4OSA0Ni4yMDI3IDQwLjk0NzUgNTAuODQ4MyAzOC4xNDc1IDUzLjM4NDhDMzcuNTkxOCA1My44ODkxIDM2Ljk3MjUgNTQuMzQzIDM2LjMyNzcgNTQuNzI5QzMzLjYxMTQgNTYuMzU2OSAzMC44ODY0IDU3Ljk3MzggMjguMTYwNCA1OS41ODg5QzI3LjA1MDIgNjAuMjQ2IDI1LjkzOTMgNjAuOTA1NyAyNC44MyA2MS41NjQ1QzI0LjgwNDIgNjEuNTc5NCAyNC43Nzg0IDYxLjU5NDMgMjQuNzUzNiA2MS42MTA5QzI0Ljc1NzkgNjEuNjM4MyAyNC43NTk1IDYxLjY2NDkgMjQuNzYzOCA2MS42OTIyQzMxLjQ2MjIgNTguNDkwMSAzOC4yNTgzIDU4LjIwMDEgNDUuMTcwNyA2MS4wMjkzQzUwLjM2NDMgNjMuMTU1NSA1NC41NTE3IDY3LjM3OTEgNTYuMTk5NiA3MC42OTQ1QzU2LjAyMTYgNzAuNzk5NiA1NS44NDU4IDcwLjkxMjUgNTUuNjcwNyA3MS4wMjI4QzU1LjI5MTYgNzEuMjY0NiA1NC45MTI1IDcxLjUwNjQgNTQuNTA1OCA3MS42ODg0QzQ3LjA5MyA3NS4wMDQ4IDM5Ljc2MyA3NC44NTUyIDMyLjU5MzggNzEuMDM2NUMyOS4zNjkzIDY5LjMxOTUgMjYuNzE4IDY2LjkxMzcgMjQuNjIxOCA2My45MDNDMjMuOTY4MiA2Ni40NDgyIDIxLjY3MzEgNjguMzQ0NSAxOC45MjAyIDY4LjM3ODZDMTUuNjI4MiA2OC40MjExIDEyLjkyNDkgNjUuNzg2MSAxMi44ODU1IDYyLjQ5NEMxMi44NDQ1IDU5LjIwMjggMTUuNDgxMyA1Ni40OTkxIDE4Ljc3NDMgNTYuNDU4M0MxOS42NDcyIDU2LjQ0NzYgMjAuNDc2OSA1Ni42MjQ2IDIxLjIyNzUgNTYuOTUwNkwyMS4yMjQ3IDU2Ljk0OThaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBvcGFjaXR5PSIwLjc1IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTkuOTg2MjEgMjQuMjE2NEM4LjUzNjM5IDIzLjg3MTggNy4xNjU2NyAyMy4yNDQ3IDUuODc4MDYgMjIuMzMwMUMzLjUyNzExIDIwLjY1OTEgMS45MzMxMSAxOC40MTkyIDEuMjA3MiAxNS42MTAyQzEuMDU2MDEgMTUuMDI2MiAwLjk3NzkxMiAxNC40MjIxIDAuODk5ODE0IDEzLjgxODFDMC44NjQ3NyAxMy41NTA2IDAuODMwNzI2IDEzLjI4MzEgMC43ODk2NzYgMTMuMDE4N0MwLjc0NzYyMyAxMi43NDYyIDAuODY2NzcxIDEyLjY1OSAxLjE0MDExIDEyLjY1NkMyLjE5MjQ0IDEyLjY0OCAzLjI0NDc1IDEyLjYzNSA0LjI5ODA4IDEyLjYyMkM1LjcxODg2IDEyLjYwNDkgNy4xMzk2NCAxMi41ODY5IDguNTYxNDIgMTIuNTgwOUMxMC40NTQ4IDEyLjU3MTkgMTIuMjkzMSAxNC4wNzA1IDEyLjY5NDYgMTUuOTMxOEMxMi43NzQ3IDE2LjMwMTUgMTIuODE2OCAxNi42ODYxIDEyLjgyMjggMTcuMDY0OEMxMi44NDg4IDE4LjY2MDYgMTIuODY3OCAyMC4yNTc0IDEyLjg4NTggMjEuODU0M0MxMi44OTI5IDIyLjUwNDQgMTIuOTAwOSAyMy4xNTU1IDEyLjkwODkgMjMuODA1N0MxMi45MDg5IDIzLjgyMDcgMTIuOTA4OSAyMy44MzU4IDEyLjkwOTkgMjMuODUwOEMxMi45MjI5IDIzLjg1NTggMTIuOTM0OSAyMy44NjE4IDEyLjk0NzkgMjMuODY2OEMxMy4yMzgzIDIwLjEzNjIgMTQuODI0MyAxNy4wOTY5IDE3LjgwMSAxNC43OTI4QzIwLjAzNzggMTMuMDYxNyAyMi45MzY1IDEyLjI5ODQgMjQuNzk4OCAxMi40MTQ2QzI0Ljc5OTggMTIuNTE4OCAyNC44MDQ4IDEyLjYyNCAyNC44MDg4IDEyLjcyODJDMjQuODE4OCAxMi45NTQ2IDI0LjgyODggMTMuMTgxIDI0LjgwNTggMTMuNDA0M0MyNC4zODUzIDE3LjQ3NTUgMjIuNDcyOSAyMC42MzcxIDE4Ljk5OTUgMjIuODAzOUMxNy40Mzc2IDIzLjc3ODYgMTUuNzE5NCAyNC4zMjk2IDEzLjg3NzEgMjQuNDg1OUMxNC44MjMzIDI1LjQxMjUgMTUuMDcyNiAyNi44OTIxIDE0LjM5MzcgMjguMTAyM0MxMy41ODI3IDI5LjU0OTggMTEuNzUxNCAzMC4wNjU3IDEwLjMwNDYgMjkuMjUzM0M4Ljg1Nzc5IDI4LjQ0MTkgOC4zNDIxNSAyNi42MDk2IDkuMTU0MTYgMjUuMTYyMUM5LjM2OTQzIDI0Ljc3ODQgOS42NTU3OSAyNC40NjA5IDkuOTg3MjEgMjQuMjE1NEw5Ljk4NjIxIDI0LjIxNjRaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K",
         backgroundSize: "75px",
         backgroundPosition: "right center",
         backgroundRepeat: "no-repeat",
         children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { width: "auto", className: "flex align-items-center gap-3", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { background: "primary", name: "assignment_late" }),
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { backgroundColor: "primary", name: "assignment_late" }),
           /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0, children: [
             /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", children: "Pealkiri" }),
             /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "Kirjeldus" })
@@ -536,15 +536,15 @@ var __dsPreview = (() => {
         ] }) })
       }
     ) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { border: "accent", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { background: "accent", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { width: "auto", className: "flex align-items-center gap-3", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { background: "primary", name: "assignment_late" }),
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { border: "accent", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { backgroundColor: "accent", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { width: "auto", className: "flex align-items-center gap-3", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { backgroundColor: "primary", name: "assignment_late" }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0, children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", children: "Pealkiri" }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "Kirjeldus" })
       ] })
     ] }) }) }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { border: "neutral-primary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { background: "neutral-primary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { width: "auto", className: "flex align-items-center gap-3", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { background: "primary", name: "calendar_today", filled: true }),
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { border: "neutral-primary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { backgroundColor: "neutral-primary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { width: "auto", className: "flex align-items-center gap-3", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(icon_exports.Icon, { backgroundColor: "primary", name: "calendar_today", filled: true }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(text_exports.Text, { color: "secondary", children: [
         "Haigusleht: ",
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("strong", { children: "118." }),
@@ -555,7 +555,7 @@ var __dsPreview = (() => {
   var AlternativeCardsTemplate = (_args) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { children: [
     /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { lg: 6, sm: 12, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Header, { background: "primary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_with_icon_exports.HeadingWithIcon, { name: "assignment_ind", headingColor: "brand", iconColor: "brand", children: "Minu tahteavaldus" }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Header, { backgroundColor: "primary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_with_icon_exports.HeadingWithIcon, { name: "assignment_ind", headingColor: "brand", iconColor: "brand", children: "Minu tahteavaldus" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { padding: { top: 0, right: 1, bottom: 1, left: 1 }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Col, { children: [
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "N\xE4iteks elundidoonorlus ja vere\xFClekanne" }),
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(separator_exports.Separator, { spacing: 1.5 }),
@@ -571,7 +571,7 @@ var __dsPreview = (() => {
     ] }),
     /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { lg: 6, sm: 12, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(card_exports.Card, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Header, { background: "brand-primary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", color: "white", children: "L\xFChike pealkiri" }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Header, { backgroundColor: "brand-primary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", color: "white", children: "L\xFChike pealkiri" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { children: [
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { color: "secondary", children: "N\xE4iteks elundidoonorlus ja vere\xFClekanne" }),
           /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { visualType: "secondary", children: "Vaata tahteavaldusi" })
@@ -601,7 +601,7 @@ var __dsPreview = (() => {
       "success-primary",
       "accent"
     ];
-    return /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: backgroundColors.map((color, index) => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { lg: 4, sm: 12, style: { marginBottom: "1.5rem" }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { background: color, borderless: color !== "primary" ? true : false, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { children: "Cabbage, comprising several cultivars of Brassica oleracea, is a leafy green, red (purple), or white (pale green) biennial plant grown as an annual vegetable crop for its dense-leaved heads." }) }) }) }, index)) });
+    return /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Row, { children: backgroundColors.map((color, index) => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { lg: 4, sm: 12, style: { marginBottom: "1.5rem" }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { backgroundColor: color, borderless: color !== "primary" ? true : false, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { children: "Cabbage, comprising several cultivars of Brassica oleracea, is a leafy green, red (purple), or white (pale green) biennial plant grown as an annual vegetable crop for its dense-leaved heads." }) }) }) }, index)) });
   };
 
   // src/tedi/components/content/card/card.stories.tsx
@@ -640,7 +640,7 @@ var __dsPreview = (() => {
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { children: "Left" }),
         /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { children: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In convallis mollis augue, vitae aliquet elit congue a. Donec vitae sagittis odio, et maximus nulla. Quisque metus augue, euismod non auctor sed, consequat in ligula. Pellentesque consectetur, justo in luctus sagittis, metus justo ultricies leo, et mollis enim ipsum id erat. Pellentesque congue ante metus, ut tempor tortor lobortis non. Proin in ligula sed ante accumsan viverra. Ut et tempor neque." })
       ] }) }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card, { borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card.Content, { background: "secondary", children: "Right" }) }) }) })
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card, { borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card.Content, { backgroundColor: "secondary", children: "Right" }) }) }) })
     ] }) });
     const getDefaultContent = (cardContent) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card.Content, { ...cardContent, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { children: "Kirjeldus" }) });
     const getNotification = (notification) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card.Notification, { ...notification, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { children: "Kaardi teavitus" }) });
@@ -699,7 +699,7 @@ var __dsPreview = (() => {
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { children: "Left" }),
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { children: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In convallis mollis augue, vitae aliquet elit congue a. Donec vitae sagittis odio, et maximus nulla. Quisque metus augue, euismod non auctor sed, consequat in ligula. Pellentesque consectetur, justo in luctus sagittis, metus justo ultricies leo, et mollis enim ipsum id erat. Pellentesque congue ante metus, ut tempor tortor lobortis non. Proin in ligula sed ante accumsan viverra. Ut et tempor neque." })
     ] }) }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card, { borderless: true, borderRadius: { left: false }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card.Content, { background: "secondary", children: "Right" }) }) }) })
+    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(grid_exports.Col, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card, { borderless: true, borderRadius: { left: false }, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card.Content, { backgroundColor: "secondary", children: "Right" }) }) }) })
   ] }) });
   var SplitCardBody = {
     render: SplitCard
@@ -735,22 +735,22 @@ var __dsPreview = (() => {
     render: GeneralTemplate,
     args: {
       card: {
-        background: "success-primary",
+        backgroundColor: "success-primary",
         border: "brand-primary"
       },
       cardContent: {
         className: "test123",
-        background: void 0,
+        backgroundColor: void 0,
         sm: {
-          background: "brand-secondary",
+          backgroundColor: "brand-secondary",
           padding: 0
         },
         md: {
-          background: "brand-tertiary",
+          backgroundColor: "brand-tertiary",
           padding: 1
         },
         lg: {
-          background: void 0,
+          backgroundColor: void 0,
           padding: 1.5
         }
       }
@@ -766,7 +766,7 @@ var __dsPreview = (() => {
         padding: 0.75
       },
       cardHeader: {
-        background: "primary",
+        backgroundColor: "primary",
         children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(heading_exports.Heading, { element: "h3", children: "Kaardi pealkiri" })
       },
       cardNotification: true
@@ -782,7 +782,7 @@ var __dsPreview = (() => {
     args: {}
   };
   var TwoToned = (_args) => /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(grid_exports.Row, { gutter: 0, children: [
-    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card, { borderRadius: { right: false }, borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card.Content, { background: "secondary", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(icon_exports.Icon, { name: "straighten", className: "text-disabled" }) }) }) }) }),
+    /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(stretch_content_exports.StretchContent, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card, { borderRadius: { right: false }, borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card.Content, { backgroundColor: "secondary", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(icon_exports.Icon, { name: "straighten", className: "text-disabled" }) }) }) }) }),
     /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(separator_exports.Separator, { axis: "vertical" }) }),
     /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(grid_exports.Col, { width: "auto", children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(card_exports.Card, { borderRadius: { left: false }, borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime3.jsxs)(card_exports.Card.Content, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("p", { className: "text-bold", children: "Mingi statistika: x kg" }),

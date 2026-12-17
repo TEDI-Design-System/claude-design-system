@@ -8,7 +8,7 @@ Variants (see `preview.html`): Default, Stars, Numbers, Icons, States, Vertical 
 import * as React from 'react';
 
 /**
- * Rating from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/rating/rating.stories.tsx).
+ * Rating from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/form/rating/rating.stories.tsx).
  */
 export interface RatingProps {
   /** Accessible name for the group; also prefixes the `readOnly` summary. */

@@ -230,7 +230,7 @@ var __dsPreview = (() => {
       },
       design: {
         type: "figma",
-        url: "https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-READY-2.45.70?node-id=8478-72385&m=dev"
+        url: "https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Ready-2.115.107?node-id=8275-69709&m=dev"
       },
       chromatic: { disableSnapshot: true }
     }
@@ -342,7 +342,7 @@ var __dsPreview = (() => {
       totalItems: 97,
       pageSize: 10,
       pageSizeOptions: [10, 25, 50, 100],
-      background: "transparent"
+      backgroundColor: "transparent"
     },
     decorators: [
       (StoryEl) => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("div", { style: { background: "var(--general-surface-secondary)", padding: "1rem" }, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(StoryEl, {}) })
@@ -630,7 +630,7 @@ var __dsPreview = (() => {
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "bold", children: "Transparent" }),
-        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { background: "secondary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card, { borderless: true, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(card_exports.Card.Content, { backgroundColor: "secondary", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
           VisualTestStory,
           {
             story: Transparent,

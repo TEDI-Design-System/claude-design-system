@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * List from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/list/list.stories.tsx).
+ * List from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/content/list/list.stories.tsx).
  */
 export interface ListProps {
   /** List children should be ListItem components */

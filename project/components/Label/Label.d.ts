@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Label from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/content/label/label.stories.tsx).
+ * Label from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/content/label/label.stories.tsx).
  */
 export interface LabelProps {
   /** The element type to render. This can be any valid HTML element, allowing flexibility in how the label is used. Defaults to 'label'. */
@@ -16,6 +16,8 @@ export interface LabelProps {
   isSmall?: boolean;
   /** Text modifiers that control how the label text is rendered, e.g. wrapping and line-breaking behavior (`'nowrap'`, `'break-word'`, `'break-all'`, `'break-spaces'`). Reuses the same modifiers as the `Text` component. Useful to prevent long labels from breaking across multiple lines and distorting form layouts. */
   modifiers?: LabelModifiers[] | LabelModifiers;
+  /** Hides the label visually while keeping it in the accessibility tree, so the control it names stays named. `'reserve-space'` also keeps the label's line of layout, to align the field with labelled siblings in the same row. */
+  visuallyHidden?: LabelVisuallyHidden;
   /** Default breakpoint for SSR, the component is rendered with this breakpoint props on the server-side. */
   defaultServerBreakpoint?: Breakpoint;
   sm?: Partial<LabelBreakpointProps>;
@@ -28,6 +30,7 @@ export interface LabelProps {
 
 // Referenced types, resolved one level deep (see the story source for the rest).
 type LabelModifiers = Extract<TextModifiers, 'nowrap' | 'break-all' | 'break-word' | 'break-spaces' | 'italic' | 'uppercase' | 'lowercase' | 'capitalize'>;
+type LabelVisuallyHidden = boolean | 'reserve-space';
 type Breakpoint = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
 type LabelBreakpointProps = {
     /**
@@ -47,4 +50,11 @@ type LabelBreakpointProps = {
      * from breaking across multiple lines and distorting form layouts.
      */
     modifiers?: LabelModifiers[] | LabelModifiers;
+    /**
+     * Hides the label visually while keeping it in the accessibility tree, so the
+     * control it names stays named. `'reserve-space'` also keeps the label's line
+     * of layout, to align the field with labelled siblings in the same row.
+     * @default false
+     */
+    visuallyHidden?: LabelVisuallyHidden;
 };

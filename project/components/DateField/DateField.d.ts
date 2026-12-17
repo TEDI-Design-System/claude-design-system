@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * DateField from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/date-field/date-field.stories.tsx).
+ * DateField from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/form/date-field/date-field.stories.tsx).
  */
 export interface DateFieldProps {
   /** Unique identifier for the date field. */
@@ -231,7 +231,7 @@ export interface DateFieldProps {
 }
 
 // Referenced types, resolved one level deep (see the story source for the rest).
-interface TextFieldProps extends BreakpointSupport<TextFieldBreakpointProps>, Omit<FormLabelProps, 'size' | 'id' | 'label'> {
+interface TextFieldProps extends BreakpointSupport<TextFieldBreakpointProps>, Omit<FormFieldLabelProps, 'size' | 'id' | 'label'> {
     /**
      * Unique identifier for the text field.
      *

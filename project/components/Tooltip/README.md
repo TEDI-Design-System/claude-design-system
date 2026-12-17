@@ -2,7 +2,7 @@ Tooltip from @tedi-design-system/react. Use via `window.Tedi.Tooltip` (the bundl
 
 Sub-components: `Tooltip.Trigger`, `Tooltip.Content`.
 
-Variants (see `preview.html`): Default, Arrow Position, Tooltip Width, Triggers, Open With Click, Uncontrolled Default Open, Controlled Open, Open Vertical Placements For Visual Test, Open Horizontal Placements For Visual Test, Open Widths For Visual Test.
+Variants (see `preview.html`): Default, Arrow Position, Tooltip Width, Triggers, Open With Click, Uncontrolled Default Open, Controlled Open, Open Vertical Placements For Visual Test, Open Horizontal Placements For Visual Test, Open Widths For Visual Test, Open Inside Scroll Container For Visual Test.
 
 ## Props
 
@@ -10,7 +10,7 @@ Variants (see `preview.html`): Default, Arrow Position, Tooltip Width, Triggers,
 import * as React from 'react';
 
 /**
- * Tooltip from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/overlays/tooltip/tooltip.stories.tsx).
+ * Tooltip from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/overlays/tooltip/tooltip.stories.tsx).
  */
 export interface TooltipProps {
   /** Adds correct event listeners that change the open state. */

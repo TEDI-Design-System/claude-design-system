@@ -125,7 +125,7 @@ Variants (see `preview.html`): Default, Logged Out, Logged Out With Search, Logg
 import * as React from 'react';
 
 /**
- * Header from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/layout/header/header.stories.tsx).
+ * Header from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/layout/header/header.stories.tsx).
  */
 export interface HeaderProps {
   /** Content rendered inside the header, typically Header.Logo, Header.Center, and Header.Actions subcomponents. */

@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * FileUpload from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/file-upload/file-upload.stories.tsx).
+ * FileUpload from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/form/file-upload/file-upload.stories.tsx).
  */
 export interface FileUploadProps {
   /** Unique HTML id for the file input, also used to associate the label and helper/error text for accessibility. When omitted, falls back to the surrounding `InputGroup`'s id or a generated one. */
@@ -44,12 +44,12 @@ export interface FileUploadProps {
   size?: 'small' | 'default';
   /** Indicates whether the input field is required. If set to `true`, the required indicator (if provided) will be displayed next to the label. */
   required?: boolean;
-  /** Controls the visibility of the label. Use `true` to hide the label visually while maintaining its space in the layout, or use 'keep-space' to hide it without collapsing the space it occupies. */
+  /** Hides the label visually while keeping it available to screen readers. Use `'keep-space'` to also keep the line it takes in the layout. */
   hideLabel?: boolean | 'keep-space';
   /** Renders the label as a `<span>` instead of a `<label>` element. This is useful when the `Form` component already handles labels internally. */
   renderWithoutLabel?: boolean;
   /** Tooltip content to display when hovering over the info button. If provided, an info button with a tooltip will be rendered. */
-  tooltip?: React.ReactNode;
+  tooltip?: ReactNode;
   /** Additional props forwarded to the underlying `Label` component. Use `modifiers` to control how the label text wraps or breaks (e.g. `{ modifiers: 'nowrap' }`) so long labels don't distort the form layout. Breakpoint keys are supported for responsive wrapping (e.g. `{ modifiers: 'nowrap', sm: { modifiers: 'break-word' } }`). */
   labelProps?: LabelModifierProps;
 }

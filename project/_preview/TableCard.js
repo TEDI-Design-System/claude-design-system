@@ -224,6 +224,17 @@ var __dsPreview = (() => {
   var ns10 = window.Tedi;
   var table_card_default = ns10["TableCard"] ?? ns10;
 
+  // tedi:src/tedi/components/content/table-card/table-card-stack/table-card-stack.tsx
+  var table_card_stack_exports = {};
+  __export(table_card_stack_exports, {
+    default: () => table_card_stack_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(table_card_stack_exports, __toESM(require_tedi_namespace()));
+  var ns11 = window.Tedi;
+  var table_card_stack_default = ns11["TableCardStack"] ?? ns11;
+
   // src/tedi/components/content/table-card/table-card.stories.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);
   var meta = {
@@ -451,7 +462,7 @@ var __dsPreview = (() => {
           ] })
         }
       ),
-      people.map((person) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)(table_card_stack_exports.TableCardStack, { children: people.map((person) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
         table_card_exports.TableCard,
         {
           title: person.name,
@@ -467,7 +478,7 @@ var __dsPreview = (() => {
           ]
         },
         person.name
-      )),
+      )) }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
         table_card_exports.TableCard,
         {
@@ -640,7 +651,7 @@ var __dsPreview = (() => {
             { label: "K\xFClastuste arv", value: "6" }
           ],
           actions: editButton,
-          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, background: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
+          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, backgroundColor: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.5, children: [
             /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
               text_group_exports.TextGroup.List,
               {
@@ -672,7 +683,7 @@ var __dsPreview = (() => {
             { label: "K\xFClastuste arv", value: "6" }
           ],
           actions: editButton,
-          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, background: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, backgroundColor: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
             text_group_exports.TextGroup.List,
             {
               type: "horizontal",
@@ -699,7 +710,7 @@ var __dsPreview = (() => {
             { label: "K\xFClastuste arv", value: "6" }
           ],
           actions: editButton,
-          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, background: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+          children: certificates.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(card_exports.Card.Content, { padding: 1, backgroundColor: "tertiary", hasSeparator: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
             text_group_exports.TextGroup.List,
             {
               type: "vertical",

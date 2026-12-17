@@ -253,7 +253,10 @@ var __dsPreview = (() => {
       ] }, key);
     }) });
   };
-  var TemplateTypes = ({ idPrefix = "", ...args }) => {
+  var TemplateTypes = ({
+    idPrefix = "",
+    ...args
+  }) => {
     return /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(grid_exports.Row, { gutterY: 2, children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(grid_exports.Col, { md: 12, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(button_group_default, { type: "primary", stretch: false, ariaLabel: "Sections", children: [
         /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { id: `${idPrefix}1`, ...args, children: "Tab 1" }),

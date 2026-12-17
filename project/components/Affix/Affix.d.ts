@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Affix from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/misc/affix/affix.stories.tsx).
+ * Affix from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/misc/affix/affix.stories.tsx).
  */
 export interface AffixProps {
   /** Affix children */

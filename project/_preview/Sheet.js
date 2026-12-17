@@ -139,6 +139,12 @@ var __dsPreview = (() => {
     HeaderType: () => HeaderType2,
     HeaderVariant: () => HeaderVariant2,
     KeepMounted: () => KeepMounted2,
+    MultipleSheets: () => MultipleSheets2,
+    MultipleSheetsBrandCenterForVisualTest: () => MultipleSheetsBrandCenterForVisualTest2,
+    MultipleSheetsDocked: () => MultipleSheetsDocked2,
+    MultipleSheetsDockedBrandCenterForVisualTest: () => MultipleSheetsDockedBrandCenterForVisualTest2,
+    MultipleSheetsDockedForVisualTest: () => MultipleSheetsDockedForVisualTest2,
+    MultipleSheetsForVisualTest: () => MultipleSheetsForVisualTest2,
     OpenBrandForVisualTest: () => OpenBrandForVisualTest2,
     OpenForVisualTest: () => OpenForVisualTest2,
     OpenScrollableForVisualTest: () => OpenScrollableForVisualTest2,
@@ -167,6 +173,12 @@ var __dsPreview = (() => {
     HeaderType: () => HeaderType,
     HeaderVariant: () => HeaderVariant,
     KeepMounted: () => KeepMounted,
+    MultipleSheets: () => MultipleSheets,
+    MultipleSheetsBrandCenterForVisualTest: () => MultipleSheetsBrandCenterForVisualTest,
+    MultipleSheetsDocked: () => MultipleSheetsDocked,
+    MultipleSheetsDockedBrandCenterForVisualTest: () => MultipleSheetsDockedBrandCenterForVisualTest,
+    MultipleSheetsDockedForVisualTest: () => MultipleSheetsDockedForVisualTest,
+    MultipleSheetsForVisualTest: () => MultipleSheetsForVisualTest,
     OpenBrandForVisualTest: () => OpenBrandForVisualTest,
     OpenForVisualTest: () => OpenForVisualTest,
     OpenScrollableForVisualTest: () => OpenScrollableForVisualTest,
@@ -276,6 +288,17 @@ var __dsPreview = (() => {
   var ns = window.Tedi;
   var icon_default = ns["Icon"] ?? ns;
 
+  // tedi:src/tedi/components/base/typography/heading/heading.tsx
+  var heading_exports = {};
+  __export(heading_exports, {
+    default: () => heading_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(heading_exports, __toESM(require_tedi_namespace()));
+  var ns2 = window.Tedi;
+  var heading_default = ns2["Heading"] ?? ns2;
+
   // tedi:src/tedi/components/base/typography/text/text.tsx
   var text_exports = {};
   __export(text_exports, {
@@ -284,8 +307,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(text_exports, __toESM(require_tedi_namespace()));
-  var ns2 = window.Tedi;
-  var text_default = ns2["Text"] ?? ns2;
+  var ns3 = window.Tedi;
+  var text_default = ns3["Text"] ?? ns3;
 
   // tedi:src/tedi/components/buttons/button/button.tsx
   var button_exports = {};
@@ -295,8 +318,19 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(button_exports, __toESM(require_tedi_namespace()));
-  var ns3 = window.Tedi;
-  var button_default = ns3["Button"] ?? ns3;
+  var ns4 = window.Tedi;
+  var button_default = ns4["Button"] ?? ns4;
+
+  // tedi:src/tedi/components/buttons/closing-button/closing-button.tsx
+  var closing_button_exports = {};
+  __export(closing_button_exports, {
+    default: () => closing_button_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(closing_button_exports, __toESM(require_tedi_namespace()));
+  var ns5 = window.Tedi;
+  var closing_button_default = ns5["ClosingButton"] ?? ns5;
 
   // tedi:src/tedi/components/content/accordion/accordion.tsx
   var accordion_exports = {};
@@ -306,8 +340,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(accordion_exports, __toESM(require_tedi_namespace()));
-  var ns4 = window.Tedi;
-  var accordion_default = ns4["Accordion"] ?? ns4;
+  var ns6 = window.Tedi;
+  var accordion_default = ns6["Accordion"] ?? ns6;
 
   // tedi:src/tedi/components/content/text-group/text-group.tsx
   var text_group_exports = {};
@@ -317,8 +351,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(text_group_exports, __toESM(require_tedi_namespace()));
-  var ns5 = window.Tedi;
-  var text_group_default = ns5["TextGroup"] ?? ns5;
+  var ns7 = window.Tedi;
+  var text_group_default = ns7["TextGroup"] ?? ns7;
 
   // tedi:src/tedi/components/form/checkbox/index.ts
   var checkbox_exports = {};
@@ -328,8 +362,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(checkbox_exports, __toESM(require_tedi_namespace()));
-  var ns6 = window.Tedi;
-  var checkbox_default = ns6["Checkbox"] ?? ns6;
+  var ns8 = window.Tedi;
+  var checkbox_default = ns8["Checkbox"] ?? ns8;
 
   // tedi:src/tedi/components/form/choice-group/choice-group.tsx
   var choice_group_exports = {};
@@ -339,8 +373,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(choice_group_exports, __toESM(require_tedi_namespace()));
-  var ns7 = window.Tedi;
-  var choice_group_default = ns7["ChoiceGroup"] ?? ns7;
+  var ns9 = window.Tedi;
+  var choice_group_default = ns9["ChoiceGroup"] ?? ns9;
 
   // tedi:src/tedi/components/form/date-field/date-field.tsx
   var date_field_exports = {};
@@ -350,8 +384,19 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(date_field_exports, __toESM(require_tedi_namespace()));
-  var ns8 = window.Tedi;
-  var date_field_default = ns8["DateField"] ?? ns8;
+  var ns10 = window.Tedi;
+  var date_field_default = ns10["DateField"] ?? ns10;
+
+  // tedi:src/tedi/components/form/radio/index.ts
+  var radio_exports = {};
+  __export(radio_exports, {
+    default: () => radio_default
+  });
+  init_define_import_meta_env();
+  init_define_process_env();
+  __reExport(radio_exports, __toESM(require_tedi_namespace()));
+  var ns11 = window.Tedi;
+  var radio_default = ns11["Radio"] ?? ns11;
 
   // tedi:src/tedi/components/form/search/search.tsx
   var search_exports = {};
@@ -361,8 +406,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(search_exports, __toESM(require_tedi_namespace()));
-  var ns9 = window.Tedi;
-  var search_default = ns9["Search"] ?? ns9;
+  var ns12 = window.Tedi;
+  var search_default = ns12["Search"] ?? ns12;
 
   // tedi:src/tedi/components/form/textfield/textfield.tsx
   var textfield_exports = {};
@@ -372,8 +417,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(textfield_exports, __toESM(require_tedi_namespace()));
-  var ns10 = window.Tedi;
-  var textfield_default = ns10["TextField"] ?? ns10;
+  var ns13 = window.Tedi;
+  var textfield_default = ns13["TextField"] ?? ns13;
 
   // tedi:src/tedi/components/form/time-field/time-field.tsx
   var time_field_exports = {};
@@ -383,8 +428,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(time_field_exports, __toESM(require_tedi_namespace()));
-  var ns11 = window.Tedi;
-  var time_field_default = ns11["TimeField"] ?? ns11;
+  var ns14 = window.Tedi;
+  var time_field_default = ns14["TimeField"] ?? ns14;
 
   // tedi:src/tedi/components/layout/vertical-spacing/index.ts
   var vertical_spacing_exports = {};
@@ -394,8 +439,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(vertical_spacing_exports, __toESM(require_tedi_namespace()));
-  var ns12 = window.Tedi;
-  var vertical_spacing_default = ns12["VerticalSpacing"] ?? ns12;
+  var ns15 = window.Tedi;
+  var vertical_spacing_default = ns15["VerticalSpacing"] ?? ns15;
 
   // tedi:src/tedi/components/misc/separator/separator.tsx
   var separator_exports = {};
@@ -405,8 +450,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(separator_exports, __toESM(require_tedi_namespace()));
-  var ns13 = window.Tedi;
-  var separator_default = ns13["Separator"] ?? ns13;
+  var ns16 = window.Tedi;
+  var separator_default = ns16["Separator"] ?? ns16;
 
   // tedi:src/tedi/components/tags/tag/tag.tsx
   var tag_exports = {};
@@ -416,8 +461,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(tag_exports, __toESM(require_tedi_namespace()));
-  var ns14 = window.Tedi;
-  var tag_default = ns14["Tag"] ?? ns14;
+  var ns17 = window.Tedi;
+  var tag_default = ns17["Tag"] ?? ns17;
 
   // tedi:src/tedi/components/overlays/sheet/sheet.tsx
   var sheet_exports = {};
@@ -427,8 +472,8 @@ var __dsPreview = (() => {
   init_define_import_meta_env();
   init_define_process_env();
   __reExport(sheet_exports, __toESM(require_tedi_namespace()));
-  var ns15 = window.Tedi;
-  var sheet_default = ns15["Sheet"] ?? ns15;
+  var ns18 = window.Tedi;
+  var sheet_default = ns18["Sheet"] ?? ns18;
 
   // src/tedi/components/overlays/sheet/sheet.stories.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);
@@ -436,6 +481,7 @@ var __dsPreview = (() => {
   var meta = {
     component: sheet_exports.Sheet,
     subcomponents: {
+      "Sheet.Group": sheet_exports.Sheet.Group,
       "Sheet.Trigger": sheet_exports.Sheet.Trigger,
       "Sheet.Content": sheet_exports.Sheet.Content,
       "Sheet.Header": sheet_exports.Sheet.Header,
@@ -735,7 +781,6 @@ var __dsPreview = (() => {
     ] })
   };
   var ActionsSlot = {
-    name: "Actions slot",
     render: () => exampleRow([
       {
         caption: "With footer",
@@ -757,7 +802,6 @@ var __dsPreview = (() => {
     ])
   };
   var CornerRadius = {
-    name: "Corner radius",
     render: () => exampleRow([
       ...[
         ["24px", "default"],
@@ -780,7 +824,6 @@ var __dsPreview = (() => {
     ])
   };
   var HeaderVariant = {
-    name: "Header variant",
     render: () => exampleRow([
       {
         caption: "Default",
@@ -800,7 +843,6 @@ var __dsPreview = (() => {
     ])
   };
   var HeaderType = {
-    name: "Header type",
     render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 2, children: [
       exampleGroup("Default", [
         {
@@ -926,11 +968,25 @@ var __dsPreview = (() => {
             )
           )
         }
+      ]),
+      exampleGroup("Custom header", [
+        {
+          caption: "Title with description",
+          content: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(sheet_exports.Sheet.Content, { "aria-labelledby": "sheet-type-custom-title", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Header, { variant: "default", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "flex flex-grow-1 align-items-center gap-2", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "flex-grow-1", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(heading_exports.Heading, { element: "h3", modifiers: "h6", id: "sheet-type-custom-title", children: "Seaded" }),
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "small", color: "secondary", children: "Muudatused salvestatakse automaatselt" })
+              ] }),
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Closer, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(closing_button_exports.ClosingButton, {}) })
+            ] }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Body, { children: settingsBody("sheet-type-custom") })
+          ] })
+        }
       ])
     ] })
   };
   var DockedPeek = {
-    name: "Docked peek",
     render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(sheet_exports.Sheet, { ...dockedSheetProps, children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Trigger, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { iconLeft: "calendar_month", children: "Vali aeg" }) }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(sheet_exports.Sheet.Content, { ...dockedContentProps, children: [
@@ -940,8 +996,109 @@ var __dsPreview = (() => {
       ] })
     ] })
   };
+  var MultiSheetExample = ({
+    docked = false,
+    initiallyOpen = false,
+    variant = "default",
+    titlePosition = "start"
+  }) => {
+    const [measurementOpen, setMeasurementOpen] = (0, import_react2.useState)(initiallyOpen);
+    const [drawingOpen, setDrawingOpen] = (0, import_react2.useState)(initiallyOpen);
+    const [measurementCollapsed, setMeasurementCollapsed] = (0, import_react2.useState)(docked);
+    const [drawingCollapsed, setDrawingCollapsed] = (0, import_react2.useState)(docked);
+    return /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Group, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(ExampleRow, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
+        button_exports.Button,
+        {
+          onClick: () => {
+            setMeasurementCollapsed(docked);
+            setDrawingCollapsed(docked);
+            setMeasurementOpen(true);
+            setDrawingOpen(true);
+          },
+          children: "Ava m\xF5lemad paneelid"
+        }
+      ),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(
+        sheet_exports.Sheet,
+        {
+          open: measurementOpen,
+          onToggle: setMeasurementOpen,
+          collapsed: measurementCollapsed,
+          onCollapsedChange: setMeasurementCollapsed,
+          children: [
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Trigger, { toggle: !docked, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { visualType: "secondary", onClick: () => setMeasurementCollapsed(false), children: "M\xF5\xF5da" }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(sheet_exports.Sheet.Content, { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
+                sheet_exports.Sheet.Header,
+                {
+                  title: "M\xF5\xF5tmine",
+                  variant,
+                  titlePosition,
+                  collapsible: docked,
+                  closeButton: docked
+                }
+              ),
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Body, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(radio_exports.Radio.Group, { label: "M\xF5\xF5tmise t\xFC\xFCp", defaultValue: "length", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(radio_exports.Radio, { label: "M\xF5\xF5da joone pikkust", value: "length" }),
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(radio_exports.Radio, { label: "M\xF5\xF5da pindala", value: "area" }),
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(radio_exports.Radio, { label: "M\xF5\xF5da ringina", value: "circle" })
+              ] }) }),
+              !docked && /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(ApplyFooter, {})
+            ] })
+          ]
+        }
+      ),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(
+        sheet_exports.Sheet,
+        {
+          open: drawingOpen,
+          onToggle: setDrawingOpen,
+          collapsed: drawingCollapsed,
+          onCollapsedChange: setDrawingCollapsed,
+          children: [
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Trigger, { toggle: !docked, children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { visualType: "secondary", onClick: () => setDrawingCollapsed(false), children: "Joonista" }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(sheet_exports.Sheet.Content, { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
+                sheet_exports.Sheet.Header,
+                {
+                  title: "Joonistamine",
+                  variant,
+                  titlePosition,
+                  collapsible: docked,
+                  closeButton: docked
+                }
+              ),
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Body, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(radio_exports.Radio.Group, { label: "Joonise t\xFC\xFCp", defaultValue: "line", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(radio_exports.Radio, { label: "Joon", value: "line" }),
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(radio_exports.Radio, { label: "Ring", value: "circle" }),
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(radio_exports.Radio, { label: "Pol\xFCgon", value: "polygon" }),
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(radio_exports.Radio, { label: "Nool", value: "arrow" })
+              ] }) }),
+              !docked && /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(ApplyFooter, {})
+            ] })
+          ]
+        }
+      )
+    ] }) });
+  };
+  var multiSheetVariants = [
+    { caption: "Default, heading left", variant: "default", titlePosition: "start" },
+    { caption: "Default, heading center", variant: "default", titlePosition: "center" },
+    { caption: "Brand, heading left", variant: "brand", titlePosition: "start" },
+    { caption: "Brand, heading center", variant: "brand", titlePosition: "center" }
+  ];
+  var MultiSheetVariants = ({ docked = false }) => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(vertical_spacing_exports.VerticalSpacing, { size: 1.5, children: multiSheetVariants.map(({ caption, variant, titlePosition }) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(vertical_spacing_exports.VerticalSpacing, { size: 0.25, children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(text_exports.Text, { modifiers: "small", color: "secondary", children: caption }),
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(MultiSheetExample, { docked, variant, titlePosition }) })
+  ] }, caption)) });
+  var MultipleSheets = {
+    render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(MultiSheetVariants, {})
+  };
+  var MultipleSheetsDocked = {
+    render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(MultiSheetVariants, { docked: true })
+  };
   var SnapPoints = {
-    name: "Snap points",
     render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(sheet_exports.Sheet, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Trigger, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { iconLeft: "layers", children: "Kihid" }) }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(sheet_exports.Sheet.Content, { snapPoints: [0.4, 0.9], children: [
@@ -976,7 +1133,6 @@ var __dsPreview = (() => {
     }
   };
   var ControlledCollapse = {
-    name: "Controlled collapse",
     render: function ControlledCollapse2() {
       const [open, setOpen] = (0, import_react2.useState)(false);
       const [collapsed, setCollapsed] = (0, import_react2.useState)(false);
@@ -1018,11 +1174,9 @@ var __dsPreview = (() => {
     }
   };
   var ContentNavigation = {
-    name: "Content navigation",
     render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(ContentNavigationSheet, {})
   };
   var ScrollableContent = {
-    name: "Scrollable content",
     render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(sheet_exports.Sheet, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(sheet_exports.Sheet.Trigger, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(button_exports.Button, { iconLeft: "edit", children: "Ava vorm" }) }),
       /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(sheet_exports.Sheet.Content, { maxHeight: "32rem", children: [
@@ -1045,7 +1199,6 @@ var __dsPreview = (() => {
     ) })
   };
   var FooterAlignment = {
-    name: "Footer alignment",
     render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(ExampleRow, { children: [
       ["left", "center", "right"].map(
         (align) => labeledTrigger(
@@ -1133,6 +1286,26 @@ var __dsPreview = (() => {
       /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(ApplyFooter, {})
     ] }) })
   };
+  var MultipleSheetsForVisualTest = {
+    ...visualTest,
+    tags: ["!dev", "!autodocs"],
+    render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(MultiSheetExample, { initiallyOpen: true })
+  };
+  var MultipleSheetsDockedForVisualTest = {
+    ...visualTest,
+    tags: ["!dev", "!autodocs"],
+    render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(MultiSheetExample, { initiallyOpen: true, docked: true })
+  };
+  var MultipleSheetsBrandCenterForVisualTest = {
+    ...visualTest,
+    tags: ["!dev", "!autodocs"],
+    render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(MultiSheetExample, { initiallyOpen: true, variant: "brand", titlePosition: "center" })
+  };
+  var MultipleSheetsDockedBrandCenterForVisualTest = {
+    ...visualTest,
+    tags: ["!dev", "!autodocs"],
+    render: () => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(MultiSheetExample, { initiallyOpen: true, docked: true, variant: "brand", titlePosition: "center" })
+  };
   var OpenSnapPointForVisualTest = {
     ...visualTest,
     tags: ["!dev", "!autodocs"],
@@ -1206,6 +1379,8 @@ var __dsPreview = (() => {
   var HeaderVariant2 = compose(sheet_stories_exports, "HeaderVariant", G, B);
   var HeaderType2 = compose(sheet_stories_exports, "HeaderType", G, B);
   var DockedPeek2 = compose(sheet_stories_exports, "DockedPeek", G, B);
+  var MultipleSheets2 = compose(sheet_stories_exports, "MultipleSheets", G, B);
+  var MultipleSheetsDocked2 = compose(sheet_stories_exports, "MultipleSheetsDocked", G, B);
   var SnapPoints2 = compose(sheet_stories_exports, "SnapPoints", G, B);
   var KeepMounted2 = compose(sheet_stories_exports, "KeepMounted", G, B);
   var Controlled2 = compose(sheet_stories_exports, "Controlled", G, B);
@@ -1219,6 +1394,10 @@ var __dsPreview = (() => {
   var OpenSmallForVisualTest2 = compose(sheet_stories_exports, "OpenSmallForVisualTest", G, B);
   var OpenWithoutHandleForVisualTest2 = compose(sheet_stories_exports, "OpenWithoutHandleForVisualTest", G, B);
   var CollapsedForVisualTest2 = compose(sheet_stories_exports, "CollapsedForVisualTest", G, B);
+  var MultipleSheetsForVisualTest2 = compose(sheet_stories_exports, "MultipleSheetsForVisualTest", G, B);
+  var MultipleSheetsDockedForVisualTest2 = compose(sheet_stories_exports, "MultipleSheetsDockedForVisualTest", G, B);
+  var MultipleSheetsBrandCenterForVisualTest2 = compose(sheet_stories_exports, "MultipleSheetsBrandCenterForVisualTest", G, B);
+  var MultipleSheetsDockedBrandCenterForVisualTest2 = compose(sheet_stories_exports, "MultipleSheetsDockedBrandCenterForVisualTest", G, B);
   var OpenSnapPointForVisualTest2 = compose(sheet_stories_exports, "OpenSnapPointForVisualTest", G, B);
   var OpenScrollableForVisualTest2 = compose(sheet_stories_exports, "OpenScrollableForVisualTest", G, B);
   return __toCommonJS(Sheet_preview_exports);

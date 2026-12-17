@@ -1,4 +1,4 @@
-TEDI is the Estonian health-and-social-services design system. This is `@tedi-design-system/react` 21.0.0-rc.35 (core 6.13.0): 90 TEDI-Ready components, the real compiled code, on `window.Tedi`. Build with these components and tokens; each component has its own README under `components/<Name>/`.
+TEDI is the Estonian health-and-social-services design system. This is `@tedi-design-system/react` 22.0.0-rc.13 (core 6.14.0): 90 TEDI-Ready components, the real compiled code, on `window.Tedi`. Build with these components and tokens; each component has its own README under `components/<Name>/`.
 
 ## Start here: wrap everything in the providers
 
@@ -265,7 +265,7 @@ Props that are easy to miss:
 
 **form**: `DateField`, `DateTimeField`, `FeedbackText`, `Field`, `FileDropzone`, `FileUpload`, `InlineEdit`, `InputGroup` (`.Prefix`, `.Suffix`, `.Input`), `NumberField`, `Rating`, `Search`, `Select`, `Slider`, `Textarea`, `TextField`, `TimeField`, `TimePicker`, `Toggle`
 
-**layout**: `Footer` (`.Side`, `.Body`, `.Section`, `.Bottom`), `Header` (`.Logo`, `.Center`, `.Actions`, `.Language`, `.Login`, `.Logout`, `.Profile`, `.Role`, `.Search`), `HideAt`, `ShowAt`, `SideNav` (`.Toggle`, `.Item`, `.Dropdown`, `.Mobile`), `SkipLinks`, `TopNav` (`.Item`, `.Group`, `.SubItem`, `.Separator`), `VerticalSpacing` (`.Item`)
+**layout**: `Footer` (`.Side`, `.Body`, `.Section`, `.Bottom`, `.List`, `.ListItem`), `Header` (`.Logo`, `.Center`, `.Actions`, `.Language`, `.Login`, `.Logout`, `.Profile`, `.Role`, `.Search`), `HideAt`, `ShowAt`, `SideNav` (`.Toggle`, `.Item`, `.Dropdown`, `.Mobile`), `SkipLinks`, `TopNav` (`.Item`, `.Group`, `.SubItem`, `.Separator`), `VerticalSpacing` (`.Item`)
 
 **grid**: `Col`, `Row`
 
@@ -277,7 +277,7 @@ Props that are easy to miss:
 
 **notifications**: `Alert`
 
-**overlay**: `Dropdown` (`.Trigger`, `.Content`, `.Item`, `.Separator`), `Modal` (`.Trigger`, `.Content`, `.Header`, `.Body`, `.Footer`, `.Closer`), `Popover` (`.Trigger`, `.Content`), `Sheet` (`.Trigger`, `.Content`, `.Header`, `.Body`, `.Footer`, `.Closer`), `InfoTooltip`, `Tooltip` (`.Trigger`, `.Content`)
+**overlay**: `Dropdown` (`.Trigger`, `.Content`, `.Item`, `.Separator`), `Modal` (`.Trigger`, `.Content`, `.Header`, `.Body`, `.Footer`, `.Closer`), `Popover` (`.Trigger`, `.Content`), `Sheet` (`.Trigger`, `.Content`, `.Header`, `.Body`, `.Footer`, `.Closer`, `.Group`), `InfoTooltip`, `Tooltip` (`.Trigger`, `.Content`)
 
 **tag**: `StatusBadge`, `Tag`
 
@@ -293,8 +293,8 @@ Still exported, but use the replacement in new designs:
 
 | | |
 |---|---|
-| Package | [`@tedi-design-system/react`](https://www.npmjs.com/package/@tedi-design-system/react) 21.0.0-rc.35, the `/tedi` entry (`/community` is not included) |
-| Tokens | `@tedi-design-system/core` 6.13.0: color 165, spacing 27, radius 10, borders 4, containers 13, zIndex 9; component-level tokens are in `components/bundle.css` |
+| Package | [`@tedi-design-system/react`](https://www.npmjs.com/package/@tedi-design-system/react) 22.0.0-rc.13, the `/tedi` entry (`/community` is not included) |
+| Tokens | `@tedi-design-system/core` 6.14.0: color 165, spacing 27, radius 10, borders 4, containers 13, zIndex 9; component-level tokens are in `components/bundle.css` |
 | Source | https://github.com/TEDI-Design-System/react |
 | Storybook | https://storybook.tedi.ee/react/rc (for people: it is client-rendered, so fetching it returns an empty page) |
 | Figma | https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/ |

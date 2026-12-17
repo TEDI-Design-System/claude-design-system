@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * Separator from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/misc/separator/separator.stories.tsx).
+ * Separator from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/misc/separator/separator.stories.tsx).
  */
 export interface SeparatorProps {
   /** Must be set to 'horizontal' or left undefined (defaults to horizontal) Must be set to 'vertical' */

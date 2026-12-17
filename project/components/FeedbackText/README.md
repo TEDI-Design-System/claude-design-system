@@ -8,7 +8,7 @@ Variants (see `preview.html`): Helper, Error, Valid, Position Left, Position Rig
 import * as React from 'react';
 
 /**
- * FeedbackText from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/form/feedback-text/feedback-text.stories.tsx).
+ * FeedbackText from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/form/feedback-text/feedback-text.stories.tsx).
  */
 export interface FeedbackTextProps {
   /** Helper text */

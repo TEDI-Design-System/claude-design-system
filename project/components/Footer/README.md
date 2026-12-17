@@ -96,7 +96,7 @@ content-sized and spread unevenly. It is breakpoint-aware:
 `mobileBreakpoint` (default `sm`) sets where the footer collapses to the stacked layout;
 `Footer.Section` takes `collapsible` and `defaultOpen`.
 
-Variants (see `preview.html`): Default, Device Frame Source, Device Frame Source Accordions, Device Frame Source Accordions Open, Logo Breakpoint Source, With Bottom Section, Custom Content, Max Width And Columns.
+Variants (see `preview.html`): Default, Device Frame Source, Device Frame Source Accordions, Device Frame Source Accordions Open, With Bottom Section, Device Frame Source Bottom Section, Show Icons, Custom Content, With Responsive Placement, Max Width And Columns.
 
 ## Props
 
@@ -104,14 +104,14 @@ Variants (see `preview.html`): Default, Device Frame Source, Device Frame Source
 import * as React from 'react';
 
 /**
- * Footer from @tedi-design-system/react@21.0.0-rc.35 (stories: ./src/tedi/components/layout/footer/footer.stories.tsx).
+ * Footer from @tedi-design-system/react@22.0.0-rc.13 (stories: ./src/tedi/components/layout/footer/footer.stories.tsx).
  */
 export interface FooterProps {
   /** `<Footer.Side>`, `<Footer.Body>` (with `<Footer.Section>` children), and `<Footer.Bottom>` slots. Recognised arrangement: 1. Zero or more `<Footer.Side placement="start">` elements (logos on the left). 2. Exactly one `<Footer.Body>`. 3. Zero or more `<Footer.Side placement="end">` elements (logos on the right). 4. Optional `<Footer.Bottom>` rendered below the main row as a strip with separator dots. Other nodes are rendered verbatim where the consumer placed them. */
   children: ReactNode;
   /** Viewport breakpoint at and below which the footer switches to its stacked mobile layout — sections collapse into accordions, sides stack, the bottom strip wraps. Propagated to every Footer subcomponent via context so they agree on the threshold. */
   mobileBreakpoint?: Breakpoint;
-  /** Caps the inner content — the column row and the bottom strip's content — to a maximum width and centers it, while the dark backgrounds stay full-bleed. Pass any CSS length (e.g. `1280`, `'1280px'`, `'80rem'`). Omit to let the content fill the full width (with the 40px padding). */
+  /** Caps the inner content — the column row and the bottom strip's content — to a maximum width and centers it, while the dark backgrounds stay full-bleed. Numbers, including number-only strings, are pixels; other strings are CSS lengths (e.g. `1280`, `'1280px'`, `'80rem'`). Omit to let the content fill the full width. */
   maxWidth?: number | string;
   /** Additional class name on the `<footer>` root. */
   className?: string;
@@ -126,13 +126,37 @@ type Breakpoint = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
 ### Default
 
 ```tsx
-export const Default: Story = {
-  render: () => (
-    <Footer mobileBreakpoint="lg">
-      <Footer.Body>
-        <StandardSections />
+export const Default: StoryObj = {
+  argTypes: {
+    ...subcomponentArgTypes(Footer.Body, { category: 'Footer.Body', prefix: 'body', include: ['columns'] }),
+    ...subcomponentArgTypes(Footer.Section, {
+      category: 'Footer.Section',
+      prefix: 'section',
+      include: ['collapsible', 'defaultOpen', 'headingLevel', 'iconBreakpoint'],
+    }),
+    ...subcomponentArgTypes(Footer.List, {
+      category: 'Footer.List',
+      prefix: 'list',
+      include: ['navigationLabel'],
+    }),
+    ...subcomponentArgTypes(Footer.Side, {
+      category: 'Footer.Side',
+      prefix: 'side',
+      include: ['placement', 'position'],
+    }),
+  },
+  args: {
+    side__placement: 'end',
+  },
+  render: (args: Record<string, unknown>) => (
+    <Footer {...getPrimaryComponentProps<FooterProps>(args)}>
+      <Footer.Body {...getSubcomponentProps(args, 'body')}>
+        <StandardSections
+          {...getSubcomponentProps<SectionOverrides>(args, 'section')}
+          firstListProps={getSubcomponentProps<Pick<FooterListProps, 'navigationLabel'>>(args, 'list')}
+        />
       </Footer.Body>
-      <Footer.Side placement="end">
+      <Footer.Side {...getSubcomponentProps(args, 'side')}>
         <LogoPlaceholder />
       </Footer.Side>
     </Footer>
@@ -170,87 +194,80 @@ export const DeviceFrameSourceAccordionsOpen: Story = {
 };
 ```
 
-### Logo Breakpoint Source
-
-```tsx
-export const LogoBreakpointSource: Story = {
-  tags: ['!dev', '!autodocs'],
-  parameters: deviceFrameSourceParams,
-  render: () => (
-    <Footer mobileBreakpoint="lg">
-      <Footer.Side placement="end" lg={{ placement: 'start' }}>
-        <LogoPlaceholder />
-      </Footer.Side>
-      <Footer.Body>
-        <StandardSections />
-      </Footer.Body>
-    </Footer>
-  ),
-};
-
-/**
- * The logo always drops to the **bottom of the footer from tablet down** and only sits on the
- * side on desktop. Two props make that work together:
- * - `mobileBreakpoint="lg"` collapses the footer to its stacked layout at `md` and below
- *   (tablet + mobile), so the side slot lands below the sections.
- * - `placement="end"` keeps the logo last (the bottom slot) while stacked; a `lg` breakpoint
- *   override flips it to its desktop side — `lg={{ placement: 'start' }}` for a left logo, or no
- *   override at all to keep it on the right.
- *
- * `position` sets the vertical alignment within the side slot on desktop. Both `placement` and
- * `position` accept breakpoint props. The first example is shown in a resizable frame so you can
- * watch the logo move; the rest reflow with the window.
- */
-```
-
 ### With Bottom Section
 
 ```tsx
 export const WithBottomSection: Story = {
-  render: () => (
+  parameters: { controls: { disable: true } },
+  render: (_args, context) => (
     <section aria-label="Footer bottom section examples">
-      <VerticalSpacing size={2}>
-        <Footer mobileBreakpoint="lg">
+      <VerticalSpacing size={1}>
+        <Footer>
           <Footer.Body>
-            <StandardSections />
+            <BottomSections />
           </Footer.Body>
           <Footer.Side placement="end">
             <LogoPlaceholder />
           </Footer.Side>
           <Footer.Bottom>
-            <Link href="#" color="inverted">
-              Facebook
-            </Link>
-            <Link href="#" color="inverted">
-              Instagram
-            </Link>
-            <Link href="#" color="inverted">
-              LinkedIn
-            </Link>
+            <Footer.List>{bottomLinks}</Footer.List>
           </Footer.Bottom>
         </Footer>
-        <Footer mobileBreakpoint="lg">
+        <Footer>
           <Footer.Body>
-            <StandardSections />
+            <BottomSections />
           </Footer.Body>
           <Footer.Side placement="end">
             <LogoPlaceholder />
           </Footer.Side>
-          <Footer.Bottom separator>
-            <Link href="#" color="inverted">
-              Facebook
-            </Link>
-            <Link href="#" color="inverted">
-              Instagram
-            </Link>
-            <Link href="#" color="inverted">
-              LinkedIn
-            </Link>
-// …
+          <Footer.Bottom>
+            <Footer.List separator>{bottomLinks}</Footer.List>
+          </Footer.Bottom>
+        </Footer>
+        <DeviceFrame
+          storyId="tedi-ready-layout-footer--device-frame-source-bottom-section"
+          label="Mobile"
+          width={360}
+          theme={(context.globals.theme as string) ?? 'default'}
+        />
+      </VerticalSpacing>
+    </section>
+  ),
+};
+```
+
+### Device Frame Source Bottom Section
+
+```tsx
+export const DeviceFrameSourceBottomSection: Story = {
+  tags: ['!dev', '!autodocs'],
+  parameters: deviceFrameSourceParams,
+  render: () => (
+    <Footer>
+      <Footer.Body>
+        <BottomSections />
+      </Footer.Body>
+      <Footer.Side placement="end">
+        <LogoPlaceholder />
+      </Footer.Side>
+      <Footer.Bottom>
+        <Footer.List separator>
+          {[1, 2, 3, 4, 5, 6].map((id) => (
+            <Footer.ListItem key={id}>
+              <Link href="#" color="inverted" underline={false}>
+                Link
+              </Link>
+            </Footer.ListItem>
+          ))}
+        </Footer.List>
+      </Footer.Bottom>
+    </Footer>
+  ),
+};
 ```
 
 Full story source: `src/tedi/components/layout/footer/footer.stories.tsx`.
 
 ## Related
 
-`Text`, `StatusBadge`, `VerticalSpacing`
+`Text`, `VerticalSpacing`
